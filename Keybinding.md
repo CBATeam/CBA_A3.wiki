@@ -4,7 +4,7 @@
 
 CBA Keybinding allows users to change the keybindings for custom addons and missions from a unified location. It also allows modders to easily include GUI-based configurable keybindings in their addons or missions without developing their own user interface and key handling routines. CBA Keybinding uses CBA's highly reliable internal key-handling routines to ensure that these keybinds persist across mission reloads, editor sessions, and other actions which can cause custom keybinds to disappear.
 
-!cba_keybinding_gui.png!
+![Keybiding GUI](https://dev.withsix.com/attachments/download/22002)
 
 ## For Users
 
