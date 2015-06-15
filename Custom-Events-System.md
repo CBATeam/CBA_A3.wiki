@@ -9,14 +9,14 @@ For state-changes, which you would want synced on JIP, use the standard``publicV
 
 ### Registering a handler for custom events
 
-* [CBA_fnc_addEventHandler](https://dev.withsix.com/docs/cba/files/events/fnc_addEventHandler-sqf.html): Add a handler for a specific event type.
-* [CBA_fnc_removeEventHandler](https://dev.withsix.com/docs/cba/files/events/fnc_removeEventHandler-sqf.html): Remove a handler for a specific event type.
+* [CBA_fnc_addEventHandler](https://dev.withsix.com/docs/cba_a3/files/events/fnc_addEventHandler-sqf.html): Add a handler for a specific event type.
+* [CBA_fnc_removeEventHandler](https://dev.withsix.com/docs/cba_a3/files/events/fnc_removeEventHandler-sqf.html): Remove a handler for a specific event type.
 
 ### Generating custom events
 
-* [CBA_fnc_localEvent](https://dev.withsix.com/docs/cba/files/events/fnc_localEvent-sqf.html): Generate an event which will be handled on only the local machine.
-* [CBA_fnc_remoteEvent](https://dev.withsix.com/docs/cba/files/events/fnc_remoteEvent-sqf.html): Generate an event which will be handled on every other machine except the local one (i.e. like `addPublicVariableEventHandler`).
-* [CBA_fnc_globalEvent](https://dev.withsix.com/docs/cba/files/events/fnc_globalEvent-sqf.html): Generate an event which will be handled on all machines, including the local one.
+* [CBA_fnc_localEvent](https://dev.withsix.com/docs/cba_a3/files/events/fnc_localEvent-sqf.html): Generate an event which will be handled on only the local machine.
+* [CBA_fnc_remoteEvent](https://dev.withsix.com/docs/cba_a3/files/events/fnc_remoteEvent-sqf.html): Generate an event which will be handled on every other machine except the local one (i.e. like `addPublicVariableEventHandler`).
+* [CBA_fnc_globalEvent](https://dev.withsix.com/docs/cba_a3/files/events/fnc_globalEvent-sqf.html): Generate an event which will be handled on all machines, including the local one.
 
 ## Naming custom events
 
