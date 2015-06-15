@@ -10,8 +10,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 * Offers a range of features for addon-makers and mission designers
 * Aims to have *community wide acceptance* and to be used as much as possible by community addons to *maintain compatibility*. 
-* The community is very much encouraged to [request new functionality](Requesting new functionality) or [submit](Submitting content) functionality*.
-  + The most obvious example would be [submitting functions](Submitting content) to be included in the CBA function library.
+* The community is very much encouraged to [request new functionality](Requesting new functionality) or [submit](Submitting content) functionality (The most obvious example would be [submitting functions](Submitting content) to be included in the CBA function library.)
 
 ## Features
 
