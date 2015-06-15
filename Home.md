@@ -19,7 +19,6 @@ What does the name _Community Base Addons_ mean? It is a system that:
 * [Key Management](Key Management) and configurable [Keybinding](Keybinding) system
 * [Custom Events System](Custom Events System)
 * [Author and Credits system](Author and Credits system) (Displayed during Main Menu and Pause Menu)
-* [Nil Check](Nil Check)
 * [Help System](Help System)
 * [Versioning System](Versioning System)
 * [UI System](UI System)
