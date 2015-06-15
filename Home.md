@@ -16,7 +16,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 * [Extended Eventhandlers](Extended Eventhandlers)
 * [Function and Macro Libraries](Function and Macro Libraries)
-* [Key Management](Key Management) and configurable [Keybinding](keybinding) system
+* [Key Management](Key Management) and configurable [Keybinding](Keybinding) system
 * [Custom Events System](Custom Events System)
 * [Author and Credits system](Author and Credits system) (Displayed during Main Menu and Pause Menu)
 * [Nil Check](Nil Check)
