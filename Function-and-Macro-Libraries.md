@@ -7,7 +7,7 @@ See [Functions and Macros reference](https://dev.withsix.com/docs/cba/index.html
 ### In the game
 
 The functions library reference can be shown in-game via a simple function call (requires CBA). 
-This is a copy of the information available in the documentation provided in the release package or online(however, the "online reference":/docs/cba/index.html might have extra or corrected information in):
+This is a copy of the information available in the documentation provided in the release package or online(however, the [online reference](https://dev.withsix.com/docs/cba/index.html) might have extra or corrected information:
 ```
 call BIS_fnc_help
 ```
