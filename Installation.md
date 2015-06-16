@@ -1,10 +1,8 @@
-# Installation
-
-## What should I download?
+# What should I download?
 
 Download the latest release of CBA from the [releases](https://github.com/CBATeam/CBA_A3/releases/latest)
 
-## Installing the files.
+# Installing the files.
 
 Unpack the archives to a temporary folder. This will create a folder named `@CBA_A3`
 
@@ -17,7 +15,7 @@ First of all is to copy the `@CBA_A3` folder into your game folder.
 And add the other mod editions depending on available games and editions, as listed above.
 
 
-## Adding CBA to the list of active mods
+# Adding CBA to the list of active mods
 
 CBA should be added to your list of addons in the first position, so any other addons that depend on it can take advantage of it.
 
