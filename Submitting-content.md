@@ -1,5 +1,3 @@
-# Submitting Content
-
 CBA is intended to be managed by the CBA team, but actually contain the best work from the whole community.
 
 By submitting content to CBA you are not giving up any rights for your work. CBA will not own the copyright to the original work and will give all proper [[credits]] for the work. CBA will give functions the _CBA_fnc__ tag so they do not clash with any other versions of those functions used outside CBA.
