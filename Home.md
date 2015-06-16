@@ -1,6 +1,6 @@
 # CBA: Community Base Addons
 
-![CBA logo](https://dev.withsix.com/attachments/download/1368)
+![CBA logo](https://github.com/CBATeam/CBA_A3/blob/master/CBA_legoblocks_4_2_250x250.png)
 
 For Bohemia Interactive's ARMA 3
 
