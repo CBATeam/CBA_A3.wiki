@@ -1,5 +1,3 @@
-# Extended Event Handlers (XEH)
-
 TODO: this wiki page is based on older documentation from the early days of XEH.
 
 # Introduction
@@ -11,6 +9,10 @@ so you can have a custom inheritance for custom units.
 Normally event handlers can only be added in configs, and trying to add a new event handler caused all previous event handlers to be overwritten. 
 This addon allows that limitation to be overcome. This is mostly useful for having addons that can add different functionality, for example visual effecs and medical systems.
 
+HOWTO guides:
+
+ * [Create a "native" XEH addon](Native XEH guide)
+ * [Add optional XEH compatibility to an existing mod or addon](Optional XEH guide) 
 
 ## Extending the *fired* event handlers.
 
