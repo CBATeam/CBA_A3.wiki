@@ -81,7 +81,7 @@ class Extended_Init_Eventhandlers
 {
     class TAG_B_Soldier_F
     {
-	TAG_init = "_this setVariable ['TAG_isHappy', true]";
+        TAG_init = "_this setVariable ['TAG_isHappy', true]";
     };
 };
 ```
