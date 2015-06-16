@@ -79,7 +79,10 @@ class CfgVehicles
 // The init event handler is moved here
 class Extended_Init_Eventhandlers
 {
+    class TAG_B_Soldier_F
+    {
 	TAG_init = "_this setVariable ['TAG_isHappy', true]";
+    };
 };
 ```
 With that config, the TAG_MyAddon addon is now compatible with other addons that use the extended event handler system. Note that this new variant of the addon will have an added dependency on `@CBA_A3`.
