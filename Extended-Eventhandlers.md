@@ -12,7 +12,7 @@ This addon allows that limitation to be overcome. This is mostly useful for havi
 HOWTO guides:
 
  * [Create a "native" XEH addon](Native XEH guide)
- * [Add optional XEH compatibility to an existing mod or addon](Optional XEH guide) 
+ * [Add optional XEH compatibility to an existing mod or addon](XEH adapter guide) 
 
 ## Extending the *fired* event handlers.
 
