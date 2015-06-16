@@ -48,12 +48,12 @@ How do we solve this? Why, by making the addon use the extended event handlers s
 This is done by removing the event handlers definition in the `CfgVehicles >> TAG_B_Soldier_F` class and placing it in a `Extended_<name of event>_Eventhandlers` section instead, outside of `CfgVehicles`. Another change that is needed is to add a *dependency* on CBA via `cba_xeh`. For the *init* event handler in this case, the result is as follows:
 ```
 /*
- * TAG_MyAddon, XEH compatible variant
+ * TAG_MyAddonX, XEH compatible variant
  *
  */
 class CfgPatches
 {
-	class TAG_MyAddon
+	class TAG_MyAddonX
 	{
 		units[] = {"TAG_B_Soldier_F"};
 		weapons[]={};
