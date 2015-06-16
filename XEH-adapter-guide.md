@@ -76,7 +76,7 @@ class CfgVehicles
 	
 	class TAG_B_Soldier_F: B_Soldier_F
 	{
-		class Eventhandlers: Eventhantlers
+		class Eventhandlers: Eventhandlers
 		{
 			delete init;	// Remove the init EH from TAG_MyAddon.pbo
 		};
@@ -85,6 +85,9 @@ class CfgVehicles
 
 class Extended_Init_Eventhandlers
 {
-	TAG_MyAddon_init = "_this setVariable ['TAG_isHappy', true]";
+	class TAG_B_Soldier_F
+	{
+		TAG_MyAddon_init = "_this setVariable ['TAG_isHappy', true]";
+	};
 };
 ```
