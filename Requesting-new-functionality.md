@@ -1,5 +1,3 @@
-# Requesting new functionality
-
 ## Criteria for a request
 
 The CBA team is happy to accept suggestions for new features, especially from addon/mission developers who intend to use that feature. However, CBA has a specific goal in mind, so it will only consider requests if the new functionality is:
