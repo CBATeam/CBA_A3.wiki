@@ -42,7 +42,7 @@ class CfgVehicles
 
         class Eventhandlers: Eventhandlers
         {
-            init = "_this setVariable ['TAG_isHappy', true]";
+            init = "(_this select 0) setVariable ['TAG_isHappy', true]";
         };
     };
 };
@@ -87,7 +87,7 @@ class Extended_Init_Eventhandlers
 {
 	class TAG_B_Soldier_F
 	{
-		TAG_MyAddon_init = "_this setVariable ['TAG_isHappy', true]";
+		TAG_MyAddon_init = "(_this select 0) setVariable ['TAG_isHappy', true]";
 	};
 };
 ```
