@@ -11,6 +11,7 @@ CBA Keybinding allows users to change the keybindings for custom addons and miss
 CBA Keybinding is easy to use. First, load Arma 3 with CBA and the mods you intend to use. 
 
 Then, to access the configuration page for CBA-defined mod keybindings:
+
 1. Select *Configure _->_ Controls* from the Main Menu.
 2. Click the *Configure Addons* button in the lower right of the dialog.
 3. Select the name of the addon you'd like to configure from the drop-down menu.
