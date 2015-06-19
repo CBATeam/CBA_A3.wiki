@@ -16,4 +16,4 @@ All CBA functions are, not unsurprisingly, under the CBA section (select _config
 
 ![functions viewer](https://dev.withsix.com/attachments/download/1311)
 
-Equivalent information: [CBA_fnc_capitalize](file:///Z:/workspace/cba_a3/docs/files/strings/fnc_capitalize-sqf.html#CBA_fnc_capitalize) can be found in the online documentation.
+Equivalent information: [CBA_fnc_capitalize](https://cbateam.github.io/CBA_A3/docs/files/strings/fnc_capitalize-sqf.html#CBA_fnc_capitalize) can be found in the online documentation.
