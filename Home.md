@@ -49,7 +49,7 @@ Use:
 Almost everyone making content for the game would benefit from using CBA.
 
 * [Making a component that uses CBA](Making a component that uses CBA)
-* [Function library reference](https://dev.withsix.com/docs/cba_a3/index.html)
+* [Function library reference](http://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
 * [Requesting new functionality](Requesting new functionality)
 * [Changelog](https://github.com/CBATeam/CBA_A3/releases)
 
