@@ -17,7 +17,7 @@ The then-XEH fired event handler system added another item to the parameters pas
 [unit, weapon, muzzle, mode, ammo, projectile]
 ```
 
-Later, as XEH was ported to Arma II, this parameter form was kept for the XEH fired event. However, in A2, BIS added a *magazine* parameter  that was sent to fired event handlers to include this:
+Later, as XEH was ported to Arma II, this parameter form was kept for the XEH fired event. However, in A2, BIS added a *magazine* parameter to the fired event data:
 ```
 [unit, weapon, muzzle, mode, ammo, magazine, projectile]
 ```
