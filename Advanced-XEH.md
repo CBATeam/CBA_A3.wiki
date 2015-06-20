@@ -21,12 +21,7 @@ Later, as XEH was ported to Arma II, this parameter form was kept for the XEH fi
 ```
 [unit, weapon, muzzle, mode, ammo, magazine, projectile]
 ```
-As you can see, that collides with the semantics of the XEH fired event handler. For this reason, a new XEH **firedBIS** event handler was introduced in CBA for Arma 2. An `Extended_FiredBIS_Eventhandlers` handler will be provided with exactly what the game engine in Arma 2 and Arma 3 gives it.
-
-
-
-
-
+As you can see, that collides with the semantics of the XEH fired event handler. For this reason, a new XEH **firedBIS** event handler was introduced in CBA for Arma 2. A `Extended_FiredBIS_Eventhandlers` handler will be provided with exactly what the game engine in Arma 2 and Arma 3 gives it.
 
 ## Pre- and post-init event handlers: meet the specials
 
