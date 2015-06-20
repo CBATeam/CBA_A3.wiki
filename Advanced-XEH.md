@@ -49,7 +49,7 @@ Typical uses:
 
 ## Running handlers on just the client or just the server
 
-Furthermore, one can limit the XEH init event handlers to just clients or just servers by placing it in a `serverInit` or `clientInit` entry within one of the init classes (ie within `Extended_PreInit_EventHandlers`, `Extended_Init_EventHandlers` or `Extended_PostInit_EventHandlers`)
+One can limit the XEH init event handlers to just clients or just servers by placing it in a `serverInit` or `clientInit` entry within one of the init classes (ie within `Extended_PreInit_EventHandlers`, `Extended_Init_EventHandlers` or `Extended_PostInit_EventHandlers`)
 
 Example:
 ```
