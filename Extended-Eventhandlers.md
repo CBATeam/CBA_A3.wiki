@@ -61,6 +61,7 @@ The following event types can have extended event handlers:
  * [Create a XEH adapter addon](XEH adapter guide)
  * [Enable "opportunistic" XEH compatibility](Opportunistic XEH guide)
  * [Advanced XEH use](Advanced XEH) (Pre- and post-init event handlers, client/server event handlers)
+ * [Per-mission and per-campaign event handlers](#missionXEH)
 
 TODO: the text below based on older documentation from the early days of XEH.
 
@@ -389,7 +390,7 @@ class Extended_PreInit_EventHandlers
 };
 ```
 
-## New in 2.04: mission and campaign XEH event handlers.
+## <a name="missionXEH"></a>New in 2.04: mission and campaign XEH event handlers.
 
 XEH is no longer limited to just addons - mission makers can create extended event handlers that appear in specific missions or a campaign by adding
 an extended event handler class in the mission or campaign 'description.ext' file. As an example, if you put the following code in a mission description.ext
