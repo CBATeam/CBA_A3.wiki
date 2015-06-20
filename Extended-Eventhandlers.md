@@ -7,8 +7,10 @@ so you can have a custom inheritance for custom units.
 Normally event handlers can only be added in configs, and trying to add a new event handler caused all previous event handlers to be overwritten. 
 This addon allows that limitation to be overcome. This is mostly useful for having addons that can add different functionality, for example visual effecs and medical systems.
 
-## Supported event types for XEH
+## Supported event types
 The full list of events in Arma 3 can be seen [here](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers)
+
+The following event types can have extended event handlers:
 
  * AnimChanged
  * AnimStateChanged
@@ -22,7 +24,7 @@ The full list of events in Arma 3 can be seen [here](https://community.bistudio.
  * EpeContactEnd
  * EpeContactStart
  * Explosion
- * Fired
+ * Fired(*)
  * FiredNear
  * Fuel
  * Gear
@@ -45,6 +47,8 @@ The full list of events in Arma 3 can be seen [here](https://community.bistudio.
  * WeaponAssembled
  * WeaponDisassembled
 
+(\*) For historical reasons, the XEH fired event handler is special. One has to use a XEH *FiredBIS* event handler to process a normal fired event.
+
 ### Unsupported events
  * HandleDamage
  * MPHit
@@ -56,6 +60,7 @@ The full list of events in Arma 3 can be seen [here](https://community.bistudio.
  * [Create a "native" XEH addon](Native XEH guide)
  * [Create a XEH adapter addon](XEH adapter guide)
  * [Enable "opportunistic" XEH compatibility](Opportunistic XEH guide)
+ * [Advanced XEH use](Advanced XEH) (Pre- and post-init event handlers, client/server event handlers)
 
 TODO: the text below based on older documentation from the early days of XEH.
 
