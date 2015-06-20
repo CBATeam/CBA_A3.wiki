@@ -47,7 +47,7 @@ The following event types can have extended event handlers:
  * WeaponAssembled
  * WeaponDisassembled
 
-(\*) For historical reasons, the XEH fired event handler is special. One has to use a XEH *FiredBIS* event handler to process a normal fired event.
+(\*) For [historical reasons](https://github.com/CBATeam/CBA_A3/wiki/Advanced-XEH#background), the XEH fired event handler is special. One has to use a XEH *FiredBIS* event handler to process a normal fired event.
 
 ### Unsupported events
  * HandleDamage
