@@ -360,9 +360,9 @@ class Extended_InitPost_EventHandlers
 
 XEH is now useable in ArmA II and adds support for a new ArmA II event - the "firedNear" event.
 
-h3. Running init EHs on just the client or just the server
+###. Running init EHs on just the client or just the server
 
-Furthermore, one can limit a certain init EH to just clients or just servers by placing it in a @serverInit@ or @clientInit@ entry within one of the Init EH classes (ie within @Extended_PreInit_EventHandlers@, @Extended_Init_EventHandlers@ or @Extended_PostInit_EventHandlers@)
+Furthermore, one can limit a certain init EH to just clients or just servers by placing it in a `serverInit` or `clientInit` entry within one of the Init EH classes (ie within `Extended_PreInit_EventHandlers`, `Extended_Init_EventHandlers` or `Extended_PostInit_EventHandlers`)
 
 Example:
 ```
