@@ -39,7 +39,7 @@ There is also a special XEH event handler type that runs *once on each unit and 
 
  * `Extended_PreInit_Eventhandlers`: runs once per gaming session at an early stage
  * `Extended_PostInit_Eventhandlers`: runs once per gaming session at a later stage, after unit init event handlers and mission editor init lines
- * `Extended_InitPost_Eventhandlers`: runs once *per unit/vehicle* after the PostInit stage. `_this select 0` is the unit/vehicle/object.
+ * `Extended_InitPost_Eventhandlers`: runs once *per unit/vehicle* after the PostInit stage. (Event data passed to the handler: `[unit]` with the unit/vehicle/object, just like a normal init event)
 
 Typical uses:
 
