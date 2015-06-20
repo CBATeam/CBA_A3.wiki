@@ -1,6 +1,6 @@
 ## The fired and firedBIS event handlers
 
-Summary: to implent an extended "fired" event handler in XEH, you should use an extended `FiredBIS` event handler
+Summary: to implent an extended "fired" event handler in XEH, you should use an `Extended_FiredBIS_Eventhandlers` event handler
 
 ### Background
 
