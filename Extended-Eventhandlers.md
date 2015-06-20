@@ -1,5 +1,3 @@
-TODO: this wiki page is based on older documentation from the early days of XEH.
-
 # Introduction
 
 The extended event handler system was created by Solus for Arma 1 and allows a virtually infinite amount of event handlers to be used together from different addons. 
@@ -9,11 +7,57 @@ so you can have a custom inheritance for custom units.
 Normally event handlers can only be added in configs, and trying to add a new event handler caused all previous event handlers to be overwritten. 
 This addon allows that limitation to be overcome. This is mostly useful for having addons that can add different functionality, for example visual effecs and medical systems.
 
-HOWTO guides:
+## Supported event types for XEH
+The full list of events in Arma 3 can be seen [here](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers)
+
+ * AnimChanged
+ * AnimStateChanged
+ * AnimDone
+ * ContainerClosed
+ * ContainerOpened
+ * ControlsShifted
+ * Dammaged
+ * Engine
+ * EpeContact
+ * EpeContactEnd
+ * EpeContactStart
+ * Explosion
+ * Fired
+ * FiredNear
+ * Fuel
+ * Gear
+ * GetIn
+ * GetOut
+ * HandleHeal
+ * Hit
+ * HitPart
+ * IncomingMissile
+ * InventoryClosed
+ * InventoryOpened
+ * Killed
+ * LandedTouchDown
+ * LandedStopped
+ * Local
+ * Respawn
+ * Put
+ * Take
+ * SoundPlayed
+ * WeaponAssembled
+ * WeaponDisassembled
+
+### Unsupported events
+ * HandleDamage
+ * MPHit
+ * MPKilled
+ * MPRespawn
+
+## HOWTO guides:
 
  * [Create a "native" XEH addon](Native XEH guide)
  * [Create a XEH adapter addon](XEH adapter guide)
  * [Enable "opportunistic" XEH compatibility](Opportunistic XEH guide)
+
+TODO: the text below based on older documentation from the early days of XEH.
 
 ## Extending the *fired* event handlers.
 
@@ -21,16 +65,14 @@ The extended fired event handler has several different parts:
 
 First the extended init EH is run for all units to add together and compile all of the inherited fired event handlers and use setVariable to attach those to the unit.
 
-The extended fired event handler is added to the base class called Extended_EventHandlers so that all the CfgVehicles class EventHandlers
-inherit it. When a unit fires and sets off the event handler the shot is immediately captured in the same game state cycle. Then the compiled
-extended fired events are called by using getVariable to retrieve them from the unit.
+The extended fired event handler is added to a base class called `Extended_Fired_EventHandlers`. When a unit fires and sets off the event handler the shot is immediately captured in the same game state cycle. Then the compiled extended fired events are called by using getVariable to retrieve them from the unit.
 
 The fired event handler init line contains the extended event handler class to look for, so you can have a custom inheritance for custom units. The event handlers are executed for the matching class and all inheriting classes.
 
 It allows more fired events to be used together, for example a script that makes shots affected by wind and a tracer script could be used together.
 
 
-# Examples
+### Examples
 
 There are two example Extended Init addons included to demonstrate how to assign new event handlers and the event handler inheritance. The example pbos should not be installed except for testing.
 
