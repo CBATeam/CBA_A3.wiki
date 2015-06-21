@@ -44,7 +44,10 @@ Typical uses:
 
 ## Running handlers on just the client or just the server
 
-One can limit the XEH init event handlers to just clients or just servers by placing it in a `serverInit` or `clientInit` entry within one of the init classes (ie within `Extended_PreInit_EventHandlers`, `Extended_Init_EventHandlers` or `Extended_PostInit_EventHandlers`)
+One can limit the XEH event handlers to just clients or just servers by placing it in a `server***` or `client***` entry.
+
+### The init events
+Here is how to do it for the init classes (ie within `Extended_PreInit_EventHandlers`, `Extended_Init_EventHandlers` or `Extended_PostInit_EventHandlers`)
 
 Example:
 ```
@@ -67,6 +70,36 @@ class Extended_PreInit_EventHandlers
 
         // This snippet runs once and only on client machines
         clientInit = "...client-only code here...";
+    };
+};
+```
+
+### All the other events
+For the other events, the principle is the same - place the server- or clientside-only event handlers for a certain vehicle or unit class inside an "inner class" within the `class Extended_<Event name>_Eventhandlers` declaration.
+
+As an example, here's how you do it for the *engine* event handler of `class Car`:
+```
+class Extended_Engine_EventHandlers
+{
+    class Car
+    {
+        // This one will be execuded on all machines
+        TAG_MyAddon_Car_engine="_this call TAG_MyAddon_Engine"
+
+        /*  In order to have client- or server-only event handlers, put them in an "inner" class
+        *  with a unique name
+        */
+        class TAG_MyAddon_CarEngine
+        {
+            // Like the normal engine handler above, this one runs on all machines
+            engine = "...code here...";
+
+            // serverEngine - runs only on the server
+            serverEngine = "...server-only code goes here...";
+
+            // This snippet runs only on client machines
+            clientEngine = "...client-only code here...";
+        };
     };
 };
 ```
