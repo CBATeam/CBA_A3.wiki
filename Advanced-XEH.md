@@ -87,8 +87,8 @@ class Extended_Engine_EventHandlers
         TAG_MyAddon_Car_engine="_this call TAG_MyAddon_Engine"
 
         /*  In order to have client- or server-only event handlers, put them in an "inner" class
-        *  with a unique name
-        */
+         *  with a unique name
+         */
         class TAG_MyAddon_CarEngine
         {
             // Like the normal engine handler above, this one runs on all machines
