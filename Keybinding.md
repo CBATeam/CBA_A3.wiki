@@ -156,7 +156,7 @@ For certain actions, you might want to execute a function on both keydown and ke
 
 If you make an incorrectly formatted call while testing, you could corrupt the keybinding registry (although many checks are in place to prevent this). If that happens, run
 ```
-profileNamespace setVariable ["cba_keybinding_registry", []]; saveProfileNamespace;
+profileNamespace setVariable ["cba_keybinding_registrynew", []]; saveProfileNamespace;
 ```
 in your debug console.
 
