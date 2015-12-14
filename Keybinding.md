@@ -57,7 +57,8 @@ mymod_fnc_showGameHint = {
 ```
 
 Now you need associate the function name with a keybind. The keybind you specify here will be the default, and calling this function later will not overwrite user changes. A keybind is an array in the format: 
-    `[[DIK code](https://community.bistudio.com/wiki/DIK_KeyCodes), [Shift?, Ctrl?, Alt?]]`
+    `[DIK code, [Shift?, Ctrl?, Alt?]]`
+where [DIK code](https://community.bistudio.com/wiki/DIK_KeyCodes) is a number representing the key.
 
 If you add the line
 ```
@@ -70,7 +71,7 @@ Example: Shift-M would be `[DIK_M, [true, false, false]]`
 Finally, to bind your function to a key, call `CBA_fnc_addKeybind`:
 
 ```
-["My Awesome Mod","show_breathing_key", "Show Breathing", {_this call mymod_fnc_showGameHint}, {}, [DIK_B, [true, true, false]]] call CBA_fnc_addKeybind;
+["My Awesome Mod","show_breathing_key", "Show Breathing", {_this call mymod_fnc_showGameHint}, "", [DIK_B, [true, true, false]]] call CBA_fnc_addKeybind;
 ```
 
 Do this in your `init.sqf` or XEH client-only event handler to ensure that it is registered when your mission/mod is initialized.
