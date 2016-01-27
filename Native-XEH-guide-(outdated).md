@@ -1,4 +1,4 @@
-__!This guide is outdated. Please refer to (this guide)[https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers] instead.__
+__!This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers) instead.__
 
 ## Introduction
 
