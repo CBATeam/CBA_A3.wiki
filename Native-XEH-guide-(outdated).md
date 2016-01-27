@@ -1,3 +1,5 @@
+__!This guide is outdated. Please refer to (this guide)[https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers] instead.__
+
 ## Introduction
 
 When you create your addon to use extended event handlers, you move the event handlers away from the `CfgVehicles` vehicle configuration into a separate set of `class Extended_XXX_EventHandlers` configuration statements which are then used by the XEH system to call your event handlers.
