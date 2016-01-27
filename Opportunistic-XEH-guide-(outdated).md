@@ -1,3 +1,6 @@
+__This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers) instead!__  
+
+
 Sometimes, it might be desirable to offer compatibility with the extended event handler system without having to depend on CBA, nor having to create an adapter addon.
 
 The third way is to review all the custom event handler in an addon and add calls to the CBA XEH functions that implement the extended event handlers into the custom event handler itself.
