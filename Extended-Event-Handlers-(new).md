@@ -180,7 +180,7 @@ Note that both add an action called `BWA3_GiveRadio`. The "Tropen"-Retexture ove
 The same limitations of the usual event handlers added via the `addEventHandler` scripting command regarding locality also apply to Extended Event Handlers. Usually the events will be executed on every machine, but certain events require the assigned object to be local. The most common examples are the `respawn` and the `killed` events.  
 A full list can be found on the on the [BI Arma Wiki](https://community.bistudio.com/wiki/Category:Event_Handlers).
 
-#### Supported events
+#### <a name="supported"></a>Supported events
 - AnimChanged
 - AnimStateChanged
 - AnimDone
