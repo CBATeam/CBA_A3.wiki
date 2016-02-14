@@ -1,4 +1,4 @@
-__This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers) instead!__  
+__This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) instead!__  
 
 
 Sometimes, it might be desirable to offer compatibility with the extended event handler system without having to depend on CBA, nor having to create an adapter addon.
