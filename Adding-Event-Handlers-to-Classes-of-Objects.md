@@ -7,59 +7,7 @@ The concept is very similar to the Extended Event Handlers (XEH), but there are 
 
 ## Supported Events
 
-All object event handlers are supported (including `init`) with the exception of `handledamage` (due to it's nature of not being stackable) and the MP event Handlers `MPhit`, `MPkilled` and `MPrespawn`.  
-
-###Supported:
-```
-animchanged
-animdone
-animstatechanged
-containerclosed
-containeropened
-controlsshifted
-dammaged
-engine
-epecontact
-epecontactend
-epecontactstart
-explosion
-fired
-firednear
-fuel
-gear
-getin
-getout
-handleheal
-handlerating
-handlescore
-hit
-hitpart
-incomingmissile
-inventoryclosed
-inventoryopened
-killed
-landedtouchdown
-landedstopped
-local
-put
-respawn
-seatswitched
-soundplayed
-take
-tasksetascurrent
-weaponassembled
-weapondisassembled
-weapondeployed
-weaponrested
-```
-
-###Not supported:
-```
-handledamage
-MPkilled
-MPrespawn
-MPhit
-```
+https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-%28new%29#supported
 
 ## CBA_fnc_addClassEventHandler
 ```
