@@ -251,7 +251,7 @@ class Extended_FiredBIS_Eventhandlers {
 };
 ```
 
-### Compatibility without dependance
+### <a name="compatibility"></a>Compatibility without dependance
 Since CBA v2.3.0., you no longer have to make your addon dependant on CBA and can still fully support addons that require Extended Event Handlers.
 
  * Inheriting the __EventHandlers__ class.  
