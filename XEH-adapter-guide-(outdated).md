@@ -1,4 +1,4 @@
-__This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers) instead!__  
+__This guide is outdated. Please refer to [this guide](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)) instead!__  
 
 
 Addon authors do not have to choose between offering *either* a standalone addon with no extra dependencies, or to create an addon that uses the extended event handler system but then requires players to load CBA along with it. It is possible to create a kind of "adapter addon" which adds XEH compatibility. The author can then offer the addon/mod in two variations:
