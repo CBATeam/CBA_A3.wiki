@@ -8,7 +8,7 @@ Events are added via `CBA_fnc_addBISEventHandler`.
 The ID returned by that function can be used to remove the event via `removeEventHandler`, `displayRemoveEventHandler`, `ctrlRemoveEventHandler` or `removeMissionEventHandler` respectively. The events can also be removed from inside the event by utilizing the special variable `_thisId`.
 
 Parameters:
-* `_object`: Thing to attach event handler to. Can be a object, display or control. `missionNamespace` is used to add mission events.
+* `_object`: Thing to attach event handler to. Can be a \<OBJECT\>, \<DISPLAY\> or \<CONTROL\>. `missionNamespace` is used to add mission events.
 * `_type` - The event handler type. \<STRING\>
 * `_function` - The function to execute when the event occurs. \<CODE\>
 * `_arguments` - Arguments to pass to event handler. They will appear as `_thisArgs` special variable.
