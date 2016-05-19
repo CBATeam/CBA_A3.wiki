@@ -57,7 +57,7 @@ class Extended_Init_EventHandlers {
 ```
 
 ### Extended_InitPost_EventHandlers
-There *InitPost* is a special Extended Event Handler type that is similar to the usual *Init* event handler, but is executed at a later point after mission start.
+The *InitPost* is a special Extended Event Handler type that is similar to the usual *Init* event handler, but is executed at a later point after mission start.
 
  * Executed after the extended *PostInit* event handlers
  * Executed after all other Init event handlers
