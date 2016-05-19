@@ -152,7 +152,7 @@ class Extended_Init_EventHandlers {
 Note: You can __exclude__ multiple classes by using an array (`exclude[] = {..., ...};`).
 
 ### Emulation of object oriented inheritance
-Similar to the `exlude` entry, but more versatile. You can overwrite the event handler of a vehicles parent class by adding an Extended Event Handler with the same class name to a child class.
+Similar to the `exclude` entry, but more versatile. You can overwrite the event handler of a vehicles parent class by adding an Extended Event Handler with the same class name to a child class.
 
 ```
 class CfgVehicles {
@@ -164,7 +164,6 @@ class Extended_Init_EventHandlers {
     class BWA3_recon_Radioman_Fleck {
         class BWA3_GiveRadio {
             init = "[_this select 0, 'tf_rt1523g_big_bwmod'] call BWA3_fnc_addBackpackRadio;";
-            exclude = "BWA3_recon_Radioman_Tropen";
         };
     };
     class BWA3_recon_Radioman_Tropen {
