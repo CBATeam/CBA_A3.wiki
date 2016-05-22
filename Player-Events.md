@@ -28,7 +28,7 @@ __Parameters:__ [`_playerUnit` \<OBJECT\>, `_newCameraMode` \<STRING\>]
 * `"visionMode"`: This event will be executed when the player changes the vision mode. Vision modes are: 0 (day), 1 (night vision) or 2 (thermal vision)  
 __Parameters:__ [`_playerUnit` \<OBJECT\>, `_newVisionMode` \<NUMBER\>]
 * `"visibleMap"`: This event will be executed when the player opens or closes the map.  
-__Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEN\>]
+__Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
 
 ## Examples
 
