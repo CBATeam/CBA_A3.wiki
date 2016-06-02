@@ -10,7 +10,7 @@ CBA Provides an author registration and credits system.
 
 Add to your config.cpp, class CfgPatches section:
 ```
-author[]= {"Author1", "Author2", "Author3"}; // ... etc
+authors[]= {"Author1", "Author2", "Author3"}; // ... etc
 authorUrl = "http://your-website.com";
 ```
 
