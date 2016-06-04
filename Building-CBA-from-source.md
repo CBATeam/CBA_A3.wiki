@@ -1,4 +1,4 @@
-Author: jonpas
+Author: [jonpas](https://gist.github.com/jonpas/7bb026d550059bf8685f3de9e3b09882)
 
 This page describes how you can setup your development environment for CBA, allowing you to properly build CBA and utilize file patching.
 
