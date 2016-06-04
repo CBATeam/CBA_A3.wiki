@@ -1,3 +1,5 @@
+Author: jonpas
+
 This page describes how you can setup your development environment for CBA, allowing you to properly build CBA and utilize file patching.
 
 ## Requirements
