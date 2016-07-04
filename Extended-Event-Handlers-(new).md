@@ -287,7 +287,7 @@ class MyAwesome_StealthFighter: Plane {
 You can also manually add the Extended Event Handlers class to your object by inheriting the base class called `CBA_Extended_EventHandlers` inside the `EventHandlers` class of your object. Note that this still does not require CBA to be loaded even though you are using this class.
 
 ```
-class CBA_Extended_EventHandlers;
+class CBA_Extended_EventHandlers_base;
 
 class CfgVehicles {
     class C_man_1;
@@ -296,7 +296,7 @@ class CfgVehicles {
 
         class EventHandlers {
             init = "_this call MyAwesome_fnc_addRandomEquipment";
-            class CBA_Extended_EventHandlers: CBA_Extended_EventHandlers {};
+            class CBA_Extended_EventHandlers: CBA_Extended_EventHandlers_base {};
         };
     };
 };
