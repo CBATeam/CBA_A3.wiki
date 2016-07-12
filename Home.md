@@ -41,14 +41,14 @@ Download:
 Use:
 * [Installation](Installation)
 * [Bugs and issues](https://github.com/CBATeam/CBA_A3/issues)
-* [Credits](Credits)
+* ~~Credits~~
 
 
 ### For Addon-makers and Mission-designers
 
 Almost everyone making content for the game would benefit from using CBA.
 
-* [Making a component that uses CBA](Making a component that uses CBA)
+* ~~Making a component that uses CBA~~
 * [Function library reference](http://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
 * [Requesting new functionality](Requesting new functionality)
 * [Changelog](https://github.com/CBATeam/CBA_A3/releases)
@@ -58,6 +58,6 @@ Almost everyone making content for the game would benefit from using CBA.
 
 CBA is intended to be developed not only by the official development team, but also by the community itself.
 
-* [Getting a copy of the development repository](Getting a copy of the development repository)
+* ~~Getting a copy of the development repository~~
 * [Building CBA from source](Building CBA from source)
 * [Submitting content](Submitting content) (functions, macros or patches).  This would make your work available to a large audience of developers and save on replicated development.
