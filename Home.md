@@ -58,6 +58,5 @@ Almost everyone making content for the game would benefit from using CBA.
 
 CBA is intended to be developed not only by the official development team, but also by the community itself.
 
-* ~~Getting a copy of the development repository~~
 * [Building CBA from source](Building CBA from source)
 * [Submitting content](Submitting content) (functions, macros or patches).  This would make your work available to a large audience of developers and save on replicated development.
