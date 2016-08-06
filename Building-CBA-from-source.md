@@ -13,9 +13,9 @@ This page describes how you can setup your development environment for CBA, allo
 
 ## Why so complicated?
 
-CBA uses macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. Additionally, Mikero’s Tools are stricter and report more errors than AddonBuilder does. The structure of this development environment also allows for [file patching](#file-patching), which is very useful for debugging.
+CBA uses macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. Additionally, Mikero’s Tools are stricter and report more errors than Addon Builder does. The structure of this development environment also allows for [file patching](#file-patching), which is very useful for debugging.
 
-Not offering .exes for the Python scripts we use allows us to make easy changes without the hassle of compiling self-extracting exes all the time.
+Not offering `.exe`s for the Python scripts we use allows us to make easy changes without the hassle of compiling self-extracting exes all the time.
 
 
 ## Getting Source Code
@@ -23,7 +23,7 @@ Not offering .exes for the Python scripts we use allows us to make easy changes 
 To actually get the CBA source code on your machine, it is recommended that you use Git. Tutorials for this are all around the web, and it allows you to track your changes and easily update your local copy.
 
 You can clone CBA with any Git command line client using the following command:
-```js
+```
 git clone https://github.com/CBATeam/CBA_A3.git
 ```
 
@@ -76,8 +76,8 @@ Files must exist in the built PBOs for file patching to work. If you create a ne
 
 By default CBA caches a compiled version of functions to reduce mission load times. This interferes with file patching. There are three ways to disable function caching:
 
-- `Load cba_cache_disable.pbo` (included in CBA’s `optionals` folder - simply move it to `addons` folder for the time being)
-- Add the following to your test missions description.ext:
+- Load `cba_cache_disable.pbo` (included in CBA’s `optionals` folder - simply move it to `addons` folder for the time being)
+- Add the following to your test mission's `description.ext`:
 ```js
 class CfgSettings {
     class CBA {
@@ -98,4 +98,4 @@ class CfgSettings {
 
 ### Restrictions
 
-Configs are not patched during run time, only at load time. You do not have have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the diagnostic exe. That includes `diag_mergeConfig` which takes a full system path (as in `p:\x\tacs\addons\my_module\config.cpp`) and allows you to selectivly reload config files.
+Configs are not patched during run time, only at load time. You do not have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the diagnostic exe. That includes `diag_mergeConfig` which takes a full system path (as in `p:\x\cba\addons\my_module\config.cpp`) and allows you to selectively reload config files.
