@@ -215,8 +215,6 @@ A full list can be found on the on the [BI Arma Wiki](https://community.bistudio
 #### Custom events
 - InitPost
 - FiredBIS
-- GetInMan
-- GetOutMan
 
 #### Not supported events
 - HandleDamage
