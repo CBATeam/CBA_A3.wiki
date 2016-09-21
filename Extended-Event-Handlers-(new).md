@@ -185,7 +185,9 @@ A full list can be found on the on the [BI Arma Wiki](https://community.bistudio
 - Fuel
 - Gear
 - GetIn
+- GetInMan
 - GetOut
+- GetOutMan
 - HandleHeal
 - Hit
 - HitPart
@@ -197,6 +199,7 @@ A full list can be found on the on the [BI Arma Wiki](https://community.bistudio
 - LandedTouchDown
 - LandedStopped
 - Local
+- Reloaded
 - Respawn
 - Put
 - Take
