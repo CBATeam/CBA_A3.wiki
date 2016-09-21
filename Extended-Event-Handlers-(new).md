@@ -29,6 +29,7 @@ class Extended_PostInit_EventHandlers {
 
 ### Extended_PreStart_EventHandlers
  * The *PreStart* event handlers will run **once** per game session, before the main menu is shown.
+ * Note that these events are executed in `uiNamespace` by default. This is because their main purpose is to do function caching.
 
 ```
 class Extended_PreStart_EventHandlers {
