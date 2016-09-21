@@ -107,19 +107,6 @@ Later, as XEH was ported to Arma II, this parameter form was kept for the XEH fi
 
 As you can see, that is different from the data the XEH fired event handler receives. For this reason, a new XEH **firedBIS** event handler was introduced in CBA for Arma 2. A `Extended_FiredBIS_Eventhandlers` handler will be provided with exactly what the game engine in Arma 2 and Arma 3 gives it.
 
-### Extended_GetInMan_EventHandlers and Extended_GetOutMan_EventHandlers
-GetInMan and GetOutMan are special events that don't usually exist in Arma 3. The idea is taken from [VBS](https://www.resources.bisimulations.com/wiki/Category:VBS:_Event_Handlers#GetInMan.2FGetOutMan). In Extended Event Handlers they work similar to the usual `getIn` and `getOut`, but they are assigned to soldier classes instead of vehicle classes. The arguments 0 and 2 in `_this` are swapped.  
-The event arguments also include the turret (index 3) from the `getIn` and `getOut` event in Arma 3.
-
-```
-class Extended_GetOutMan_EventHandlers {
-    class CAManBase {
-        class Test_getoutman {
-            getOutMan = "systemChat str _this";
-        };
-    };
-};
-```
 
 ### client and server prefix
 One can limit the Extended Event Handlers to just clients or just servers by placing it in a `server***` or `client***` entry.
