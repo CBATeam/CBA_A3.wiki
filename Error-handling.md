@@ -10,6 +10,7 @@ The following log macros are available:
     LOG(<message>);
     WARNING(<message>);
     ERROR(<message>);
+    ERROR_MSG(<message>);
     MESSAGE_WITH_TITLE(<title>,<message>);
     ERROR_WITH_TITLE(<title>,<message>);
 ```
@@ -42,7 +43,7 @@ All messages will be displayed in the following format:
 
 If `PREFIX` and `COMPONENT` are undefined, they default to `[CBA] (diagnostic)`.
 
-The macros `LOG()`, `WARNING()`, `ERROR()` and `INFO()` also have "format"-versions. These can be used to display the values of variables. They behave exactly like the `format` scripting command:
+The macros `LOG()`, `WARNING()`, `ERROR()`, `ERROR_MSG()` and `INFO()` also have "format"-versions. These can be used to display the values of variables. They behave exactly like the `format` scripting command:
 ```
 ERROR_2("%1 count: %2!", "banana", 5);
 ->
@@ -60,6 +61,7 @@ When using `MESSAGE_WITH_TITLE` lines can be seperated by using `\n`.
     LOG("my log message");
     WARNING("my warning message");
     ERROR("my error message");
+    ERROR_MSG("my on screen and RPT error message");
     MESSAGE_WITH_TITLE("CUSTOM","my custom message");
     ERROR_WITH_TITLE("my error","line1\nline2\nline3");
 ```
@@ -77,7 +79,7 @@ output:
             line3
 ```
 
-`ERROR()` and `ERROR_WITH_TITLE()` will aditionally create the following ui pop up message:
+`ERROR_MSG()` and `ERROR_WITH_TITLE()` will aditionally create the following ui pop up message:
 ![http://i.imgur.com/0Kf088A.png](http://i.imgur.com/0Kf088A.png)
 
 `INFO()` will not log the file path and line number.
