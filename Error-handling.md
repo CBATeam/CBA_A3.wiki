@@ -54,7 +54,7 @@ In `LOG_n`, `n` must be the exact number of additional arguments. `n` can range 
 
 ### Examples
 
-When using `MESSAGE_WITH_TITLE` lines can be seperated by using `\n`.
+When using `ERROR_MSG` or `ERROR_WITH_TITLE` lines can be seperated by using `\n`.
 
 ```
     INFO("my info message");
