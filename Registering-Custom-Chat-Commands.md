@@ -11,7 +11,7 @@ Parameters:
     _availableFor - "all", "admin" or "adminLogged" (optional, default: "admin") <STRING>
 ```
 
-The function has local effects and has to be executed on every machine (e.g. postInit or init.sqf). The function should be executed everywhere, even if the chat command is meant to be available to admins only. Restrictions are checked when the command was entered.
+The function has local effects and has to be executed on every machine (e.g. postInit or init.sqf). The function should be executed everywhere, even if the chat command is meant to be available to admins only. Restrictions are checked when the command was entered. Chat commands are case insensitive and not cross-compatible with [`serverCommand`](https://community.bistudio.com/wiki/serverCommand) or [`serverCommandAvailable`](https://community.bistudio.com/wiki/serverCommandAvailable).
 
 ## Passed arguments
 
