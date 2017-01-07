@@ -39,6 +39,15 @@ Depending on the third parameter of `CBA_fnc_registerChatCommand`, the chat comm
 The restriction is checked every time after the chat command was entered. A local hosted MP client is treated as logged in admin.
 
 ## Examples
+```sqf
+["hint", {
+    hint str (_this select 0);
+}] call CBA_fnc_registerChatCommand;
+```
+
+Usage:
+
+`#hint hello world`
 
 ```sqf
 ["skipTime", {
