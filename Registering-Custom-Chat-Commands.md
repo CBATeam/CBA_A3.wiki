@@ -98,12 +98,12 @@ ___
 
 ```sqf
 ["killAll", {
-    params [["_side", "all"]];
+    params ["_side"];
 
     private _killList = allUnits;
 
     switch (toLower _side) do {
-        case "all": {};
+        case "": {};
         case "west": {
             _killList = _killList select {side group _x == west};
         };
