@@ -88,6 +88,7 @@ ___
 
     _unit setDamage 1;
 }, "adminLogged"] call CBA_fnc_registerChatCommand;
+```
 
 Usage:
 
