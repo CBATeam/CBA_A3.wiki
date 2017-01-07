@@ -11,7 +11,7 @@ Parameters:
     _availableFor - "all", "admin" or "adminLogged" (optional, default: "admin") <STRING>
 ```
 
-The function has local effects and has to be executed on every machine (e.g. postInit or init.sqf). The function should be executed everywhere, even if the chat command is meant to be only available to admins. Restrictions are checked when the command was entered.
+The function has local effects and has to be executed on every machine (e.g. postInit or init.sqf). The function should be executed everywhere, even if the chat command is meant to be available to admins only. Restrictions are checked when the command was entered.
 
 ## Passed arguments
 
@@ -32,9 +32,9 @@ Chat commands cannot be unregistered, but the same command can be overwritten wi
 ## Restrictions
 Depending on the third parameter of `CBA_fnc_registerChatCommand`, the chat command can only be executed by:
 
-"admin": Voted or logged in admins (default)
-"adminLogged": Logged in admins only
-"all": Everyone
+- "admin": Voted or logged in admins (default)
+- "adminLogged": Logged in admins only
+- "all": Everyone
 
 The restriction is checked every time after the chat command was entered.
 
