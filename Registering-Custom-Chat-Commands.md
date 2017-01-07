@@ -23,9 +23,9 @@ registered command:
 `customCommand`
 
 usage:
-`#customCommand argument1 argument2`
+`#customCommand argument`
 
-`"argument1"` and `"argument2"` are passed as STRINGs inside the `_this` variable ARRAY.
+`"argument"` is passed as STRING inside the `_this` variable ARRAY.
 
 Chat commands cannot be unregistered, but the same command can be overwritten with an empty function (`{}`) by using `CBA_fnc_registerChatCommand` again if necessary.
 
