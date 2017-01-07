@@ -49,6 +49,8 @@ Usage:
 
 `#hint hello world`
 
+___
+
 ```sqf
 ["skipTime", {
     parseNumber (_this select 0) remoteExec ["skipTime"];
