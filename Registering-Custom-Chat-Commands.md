@@ -18,6 +18,7 @@ The function has local effects and has to be executed on every machine (e.g. pos
 The code block is executed locally on the machine where the registered chat command was entered. The chat command is registered without the leading #, but when used ingame the command has to be prefixed with #.
 
 Example:
+
 registered command:
 `customCommand`
 
