@@ -27,7 +27,7 @@ usage:
 
 `"argument1"` and `"argument2"` are passed as STRINGs inside the `_this` variable ARRAY.
 
-Chat commands cannot be unregistered, but the same command can be overwritten with an empty function (`{}`) by using `CBA_fnc_registerChatCommand` if necessary.
+Chat commands cannot be unregistered, but the same command can be overwritten with an empty function (`{}`) by using `CBA_fnc_registerChatCommand` again if necessary.
 
 ## Restrictions
 Depending on the third parameter of `CBA_fnc_registerChatCommand`, the chat command can only be executed by:
