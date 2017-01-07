@@ -42,7 +42,7 @@ The restriction is checked every time after the chat command was entered. A loca
 ```sqf
 ["hint", {
     hint str (_this select 0);
-}] call CBA_fnc_registerChatCommand;
+}, "all"] call CBA_fnc_registerChatCommand;
 ```
 
 Usage:
@@ -61,6 +61,37 @@ Usage:
 
 `#skipTime 6`
 
+___
+
+["kill", {
+    params ["_name"];
+
+    // pick unit that matches given name
+    // reports null when no or more than one unit was found
+    private _fnc_findMatch = {
+        params ["_name"];
+
+        private _matches = [];
+
+        {
+            if ([_name, name _x] call BIS_fnc_inString) then {
+                _matches pushBack _x;
+            };
+        } forEach ([] call CBA_fnc_players);
+
+        if (count _matches == 1) exitWith {_matches select 0};
+        objNull
+    };
+
+    private _unit = _name call _fnc_findMatch;
+
+    _unit setDamage 1;
+}, "adminLogged"] call CBA_fnc_registerChatCommand;
+
+Usage:
+
+`#killall commy`  
+-> kills "Gefr. commy2"
 ___
 
 ```sqf
@@ -93,7 +124,7 @@ ___
     };
 
     { _x setDamage 1 } forEach _killList;
-}, "adminLogged"] call CBA_fnc_registerChatCommand;
+}] call CBA_fnc_registerChatCommand;
 ```
 
 Usage:
