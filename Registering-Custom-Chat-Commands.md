@@ -85,6 +85,6 @@ ___
 ```
 
 Usage:
-`#killall west`
-`#killall players`
-`#killall` (everyone)
+`#killall west`  
+`#killall players`  
+`#killall` (everyone)  
