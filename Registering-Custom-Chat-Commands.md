@@ -47,6 +47,7 @@ The restriction is checked every time after the chat command was entered.
 ```
 
 Usage:
+
 `#skipTime 6`
 
 ___
@@ -85,6 +86,7 @@ ___
 ```
 
 Usage:
+
 `#killall west`  
 `#killall players`  
 `#killall` (everyone)  
