@@ -41,7 +41,7 @@ The restriction is checked every time after the chat command was entered. A loca
 ## Examples
 ```sqf
 ["hint", {
-    hint str (_this select 0);
+    hint (_this select 0);
 }, "all"] call CBA_fnc_registerChatCommand;
 ```
 
