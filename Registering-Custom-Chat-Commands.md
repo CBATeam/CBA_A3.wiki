@@ -36,7 +36,7 @@ Depending on the third parameter of `CBA_fnc_registerChatCommand`, the chat comm
 - "adminLogged": Logged in admins only
 - "all": Everyone
 
-The restriction is checked every time after the chat command was entered.
+The restriction is checked every time after the chat command was entered. A local hosted MP client is treated as logged in admin.
 
 ## Examples
 
