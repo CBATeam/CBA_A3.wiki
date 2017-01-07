@@ -63,6 +63,7 @@ Usage:
 
 ___
 
+```sqf
 ["kill", {
     params ["_name"];
 
@@ -90,7 +91,7 @@ ___
 
 Usage:
 
-`#killall commy`  
+`#kill commy`  
 -> kills "Gefr. commy2"
 ___
 
