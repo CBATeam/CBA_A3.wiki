@@ -1,5 +1,3 @@
-# CBA Settings System
-
 1. [How to use already existing settings?](#how-to-use-already-existing-settings)  
 1.1. [Client Settings](#client-settings)  
 1.2. [Mission Settings](#mission-settings)  
