@@ -10,5 +10,5 @@ Example:
 Result:
 ![http://i.imgur.com/A0IDYHb.jpg](http://i.imgur.com/A0IDYHb.jpg)
 
-Note that when respawn is disabled in the mission, every unit in the group should have the teams name added to their `Role Description`, because killed units are removed from the lobby and therefore can no longer change the group name.
+Note that when respawn is disabled in the mission, every unit in the group should have the group name added to their `Role Description`, because killed units are removed from the lobby and therefore can no longer change the group name.
 `@` can no longer be used as a character in unit names in the lobby.
