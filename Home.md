@@ -14,14 +14,14 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 ## Features
 
-* [Extended Eventhandlers](Extended Eventhandlers)
-* [Function and Macro Libraries](Function and Macro Libraries)
-* [Key Management](Key Management) and configurable [Keybinding](Keybinding) system
-* [Custom Events System](Custom Events System)
-* [Author and Credits system](Author and Credits system) (Displayed during Main Menu and Pause Menu)
-* [Help System](Help System)
-* [Versioning System](Versioning System)
-* [UI System](UI System)
+* [Extended Eventhandlers](Extended-Event-Handlers-(new))
+* [Function and Macro Libraries](Function-and-Macro-Libraries)
+* [Key Management](Key-Management) and configurable [Keybinding](Keybinding) system
+* [Custom Events System](Custom-Events-System)
+* [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
+* [Help System](Help-System)
+* [Versioning System](Versioning-System)
+* [UI System](UI-System)
 
 ## Availability
 
@@ -50,7 +50,7 @@ Almost everyone making content for the game would benefit from using CBA.
 
 * ~~Making a component that uses CBA~~
 * [Function library reference](http://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
-* [Requesting new functionality](Requesting new functionality)
+* [Requesting new functionality](Requesting-new-functionality)
 * [Changelog](https://github.com/CBATeam/CBA_A3/releases)
 
 
@@ -58,5 +58,5 @@ Almost everyone making content for the game would benefit from using CBA.
 
 CBA is intended to be developed not only by the official development team, but also by the community itself.
 
-* [Building CBA from source](Building CBA from source)
-* [Submitting content](Submitting content) (functions, macros or patches).  This would make your work available to a large audience of developers and save on replicated development.
+* [Building CBA from source](Building-CBA-from-source)
+* [Submitting content](Submitting-content) (functions, macros or patches).  This would make your work available to a large audience of developers and save on replicated development.
