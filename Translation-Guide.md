@@ -7,7 +7,7 @@ This page describes in short how you can help translating CBA into your language
 5. Clone that fork to your PC (There are a lot of tools and tutorials how to do this (e.g. [GitHub for Windows](https://windows.github.com)))
 6. Download [tabler](https://github.com/bux578/tabler/releases) and extract it somewhere
 7. Open the `tabler.exe` and in the menu click "File > Open language files"
-8. Point tabler to the cloned ACE3 directory
+8. Point tabler to the cloned CBA directory
 9. Start translating
 10. When done go to the menu and click "File > Save language files"
 11. Commit your changes to your local cloned repository
