@@ -47,7 +47,7 @@ Note that the Import and Export functions might not be available in multiplayer,
 
 ## Add Settings File To Mission Without CBA
 _requires 3.5_  
-The `cba_settings.sqf` file of a mission is ignored by default. If the file is present when the mission is saved in the editor, a flag will be set and enable the mission to read the file. This only works if CBA is present when the mission is saved. To avoid creating a dependency, the mission maker can manually add the flag to `the description.ext`:
+The `cba_settings.sqf` file of a mission is ignored by default. If the file is present when the mission is saved in the editor, a flag will be set and enable the mission to read the file. This only works if CBA is present when the mission is saved. To avoid creating a dependency, the mission maker can manually add the flag to the `description.ext`:
 ```cpp
 cba_settings_hasSettingsFile = 1;
 ```
