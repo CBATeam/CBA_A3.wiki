@@ -4,7 +4,8 @@
 1.3. [Server Settings](#server-settings)  
 1.4. [Userconfig](#userconfig)  
 1.5. [Export and Import Function](#export-and-import-function)  
-1.6. [Presets System](#presets-system)  
+1.6. [Add Settings File To Mission Without CBA](add-settings-file-to-mission-without-cba)  
+1.7. [Presets System](#presets-system)  
 
 2. [How to create a custom setting for my mission or mod?](#how-to-create-a-custom-setting-for-my-mission-or-mod)  
 2.1. [Creating a setting](#creating-a-setting)  
@@ -43,6 +44,14 @@ Note that settings defined in the userconfig cannot be changed in the ingame _se
 Settings can be exported to the clipboard and imported from the clipboard using the ingame _settings menu_ in a format that can be stored in any type of text file.  
 The exported settings can be pasted into the various __cba_settings.sqf__ files described above.  
 Note that the Import and Export functions might not be available in multiplayer, because Arma disables the clipboard for security reasons.
+
+## Add Settings File To Mission Without CBA
+_requires 3.5_  
+The `cba_settings.sqf` file of a mission is ignored by default. If the file is present when the mission is saved in the editor, a flag will be set and enable the mission to read the file. This only works if CBA is present when the mission is saved. To avoid creating a dependency, the mission maker can manually add the flag to `the description.ext`:
+```cpp
+cba_settings_hasSettingsFile = 1;
+```
+Note that this will crash the mission on a dedicated server if the file is not present in the mission.
 
 ## Presets System
 ![http://i.imgur.com/l2x9HmF.png](http://i.imgur.com/l2x9HmF.png)
