@@ -4,7 +4,7 @@
 1.3. [Server Settings](#server-settings)  
 1.4. [Userconfig](#userconfig)  
 1.5. [Export and Import Function](#export-and-import-function)  
-1.6. [Add Settings File To Mission Without CBA](add-settings-file-to-mission-without-cba)  
+1.6. [Add Settings File To Mission Without CBA](#add-settings-file-to-mission-without-cba)  
 1.7. [Presets System](#presets-system)  
 
 2. [How to create a custom setting for my mission or mod?](#how-to-create-a-custom-setting-for-my-mission-or-mod)  
