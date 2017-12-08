@@ -17,4 +17,4 @@ url = "http://your-website.com";
 # Shared version display
 
 Help declutter the main menu.
-See [Versioning System](Versioning System)
+See [Versioning System](Versioning-System)
