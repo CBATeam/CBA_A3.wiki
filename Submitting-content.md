@@ -1,6 +1,6 @@
 CBA is intended to be managed by the CBA team, but actually contain the best work from the whole community.
 
-By submitting content to CBA you are not giving up any rights for your work. CBA will not own the copyright to the original work and will give all proper [[credits]] for the work. CBA will give functions the _CBA_fnc__ tag so they do not clash with any other versions of those functions used outside CBA.
+By submitting content to CBA you are not giving up any rights for your work. CBA will not own the copyright to the original work and will give all proper credits for the work. CBA will give functions the _CBA_fnc__ tag so they do not clash with any other versions of those functions used outside CBA.
 
 ## Critera for new content
 
@@ -16,7 +16,7 @@ If you want to know if something is appropriate, please ask us.
 
 Not only must the submission be _fit for purpose_, but it must also adhere to certain standards:
 
-* [Formatted header](Documenting SQF functions) so our automated systems can read it.
+* [Formatted header](Documenting-SQF-functions) so our automated systems can read it.
 * Clearly laid out code that is easy to read and maintain (e.g. __numberOfTanks_ is preferred over __t_ as a variable name).
 * Proper use of private variables in functions.
 * Provide [unit tests](unit tests).
