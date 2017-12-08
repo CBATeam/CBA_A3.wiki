@@ -14,9 +14,10 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 ## Features
 
-* [Extended Eventhandlers](Extended-Event-Handlers-(new))
+* [Extended EventHandlers](Extended-Event-Handlers-(new))
 * [Function and Macro Libraries](Function-and-Macro-Libraries)
-* [Key Management](Key-Management) and configurable [Keybinding](Keybinding) system
+* [Keybinding System](Key-Management) and configurable [Keybinding](Keybinding) system
+* [Settings System](CBA-Settings-System)
 * [Custom Events System](Custom-Events-System)
 * [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
 * [Help System](Help-System)
@@ -48,7 +49,6 @@ Use:
 
 Almost everyone making content for the game would benefit from using CBA.
 
-* ~~Making a component that uses CBA~~
 * [Function library reference](http://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
 * [Requesting new functionality](Requesting-new-functionality)
 * [Changelog](https://github.com/CBATeam/CBA_A3/releases)
