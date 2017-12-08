@@ -14,11 +14,16 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 ## Features
 
-* [Extended EventHandlers](Extended-Event-Handlers-(new))
+* [Extended Event Handlers](Extended-Event-Handlers-(new))
 * [Function and Macro Libraries](Function-and-Macro-Libraries)
 * [Keybinding System](Key-Management) and configurable [Keybinding](Keybinding) system
 * [Settings System](CBA-Settings-System)
 * [Custom Events System](Custom-Events-System)
+* Extended Debug Console and [Remote Debugging](Target-Debugging)
+* [Naming of groups on the lobby screen](Name-Groups-in-Lobby)
+* Ability to register [Custom Chat Commands](Registering-Custom-Chat-Commands)
+* Ability to rotate remote objects as Zeus
+* Joint Rails and weapon attachment modes
 * [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
 * [Help System](Help-System)
 * [Versioning System](Versioning-System)
