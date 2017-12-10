@@ -24,6 +24,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 * Ability to register [Custom Chat Commands](Registering-Custom-Chat-Commands)
 * Ability to rotate remote objects as Zeus
 * Joint Rails and weapon attachment modes
+* [Extended Weapon Animations Framework](Weapon-Animations-Framework)
 * [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
 * [Help System](Help-System)
 * [Versioning System](Versioning-System)
