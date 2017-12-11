@@ -16,7 +16,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 
 * [Extended Event Handlers](Extended-Event-Handlers-(new)) and [Class Event Handlers](Adding-Event-Handlers-to-Classes-of-Objects)
 * [Function and Macro Libraries](Function-and-Macro-Libraries)
-* [Keybinding System](Key-Management) and configurable [Keybinding](Keybinding) system
+* [Keybinding System](Key-Management) and configurable [Keybind](Keybinding) system
 * [Settings System](CBA-Settings-System)
 * [Custom Events System](Custom-Events-System)
 * Extended Debug Console and [Remote Debugging](Target-Debugging)
