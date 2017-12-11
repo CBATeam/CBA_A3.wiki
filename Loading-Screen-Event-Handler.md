@@ -1,4 +1,4 @@
-_requires CBA_A3 v3.5.1 or later_
+_requires CBA_A3 v3.6.0 or later_
 
 CBA adds the possibility to execute code once the initial loading screen of the mission is finished. If the briefing is enabled, this means the loading screen after the briefing was confirmed by the player.
 
