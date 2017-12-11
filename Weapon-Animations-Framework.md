@@ -1,4 +1,4 @@
-_requires CBA_A3 v3.5.1 or later_
+_requires CBA_A3 v3.6.0 or later_
 
 CBA includes a framework to animate bolt operated weapons and pump-action shotguns.
 
