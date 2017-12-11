@@ -21,8 +21,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 * [Custom Events System](Custom-Events-System)
 * Extended Debug Console and [Remote Debugging](Target-Debugging)
 * [Naming of groups on the lobby screen](Name-Groups-in-Lobby)
-* Ability to register [Custom Chat Commands](Registering-Custom-Chat-Commands)
-* Ability to rotate remote objects as Zeus
+* [Custom Chat Commands](Registering-Custom-Chat-Commands)
 * Joint Rails and weapon attachment modes
 * [Extended Weapon Animations Framework](Weapon-Animations-Framework)
 * [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
