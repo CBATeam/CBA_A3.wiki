@@ -1,5 +1,3 @@
-# Custom Chat Commands
-
 ## How to register a chat command with CBA
 
 Commands are registered with `CBA_fnc_registerChatCommand`.
