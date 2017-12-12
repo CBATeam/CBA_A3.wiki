@@ -1,5 +1,3 @@
-# Player Events
-
 ## What are CBA Player Events?
 
 Player Events are event handlers that are based around properties of the players avatar that are pretty usefull, but unfortunately require polling. Multiple addons can make use of this framework to minimize calculation time.
@@ -40,7 +38,7 @@ __Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
 ## Examples
 
 Event that prints the selected weapons name into the chat:
-```
+```sqf
 if (hasInterface) then {
     ["weapon", {
         params ["_player", "_weapon"];
