@@ -35,7 +35,7 @@ If a mission setting is set to overwrite the clients, it also overwrites the ser
 In single-player mode, the players machine is the server and has therefore the option to overwrite the mission settings.
 
 ## Userconfig
-Settings can be exported using the _export funtion_ (described below) and be pasted into an optional file in the userconfig folder. The filepath is `Arma 3\userconfig\cba_settings.sqf`.  
+Settings can be exported using the _export function_ (described below) and be pasted into an optional file in the userconfig folder. The filepath is `Arma 3\userconfig\cba_settings.sqf`.  
 This works for a dedicated server as well as the clients, but requires the `-filePatching` startup parameter.  
 Alternatively one can use _Addon Builder_ to create a PBO that contains the userconfig settings file. The addon is called `cba_settings_userconfig` and can be found in the _template_ folder. An empty __cba_settings.sqf__ is already placed inside. The binarized PBO would have to be placed inside the `@CBA_A3\addons\` folder. This method does not require file patching to be enabled.  
 Note that settings defined in the userconfig cannot be changed in the ingame _settings menu_.
