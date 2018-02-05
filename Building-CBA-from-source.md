@@ -8,6 +8,7 @@ This page describes how you can setup your development environment for CBA, allo
 - Run Arma 3 and Arma 3 Tools directly from Steam once to install registry entries (and again after every update)
 - [Python 3.x](https://www.python.org/)
 - [Mikero Tools](http://tom4897.info/app/tools/community/): DePbo, DeOgg, Rapify, MakePbo, PboProject
+  - `*.hpp` removed from PboProject’s "Exclude From Pbo" list
 - Python, Mikero Tools and Git in PATH environment variable
 
 
