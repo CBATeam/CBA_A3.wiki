@@ -6,6 +6,7 @@
 1.5. [Export and Import Function](#export-and-import-function)  
 1.6. [Add Settings File To Mission Without CBA](#add-settings-file-to-mission-without-cba)  
 1.7. [Presets System](#presets-system)  
+1.8. [Access Whitelist](#access-whitelist)  
 
 2. [How to create a custom setting for my mission or mod?](#how-to-create-a-custom-setting-for-my-mission-or-mod)  
 2.1. [Creating a setting](#creating-a-setting)  
@@ -59,6 +60,12 @@ Note that this will crash the mission on a dedicated server if the file is not p
 The ingame _settings menu_ can save whole _presets_ of settings. These _presets_ can be used to quickly transfer settings from the client to the server or the mission and vice versa.  
 The _presets_ of the last three missions you played and of the last three servers you played on will be "autosaved".  
 _Presets_ can be selected during the briefing. The admin can also change the servers _preset_ (or change any individual setting).
+
+
+## Access Whitelist
+_requires 3.7_  
+You can limit who can edit the settings on the Server tab by addon or description.ext.  
+See: https://github.com/CBATeam/CBA_A3/pull/892
 
 ___
 
