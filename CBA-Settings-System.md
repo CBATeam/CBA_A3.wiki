@@ -8,7 +8,7 @@
 1.7. [Presets System](#presets-system)  
 1.8. [Access Whitelist](#access-whitelist)  
 
-2. [How to create a custom setting for my mission or mod?](#how-to-create-a-custom-setting-for-my-mission-or-mod)  
+2. [Create a custom setting for mission or mod](#create-a-custom-setting-for-mission-or-mod)  
 2.1. [Creating a setting](#creating-a-setting)  
 2.2. [Arguments of `CBA_Settings_fnc_init`](#arguments-of-cba_settings_fnc_init)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.1. [Supported setting types](#supported-setting-types-_settingtype)  
@@ -69,7 +69,7 @@ See: https://github.com/CBATeam/CBA_A3/pull/892
 
 ___
 
-# How to create a custom setting for my mission or mod?
+# Create a custom setting for mission or mod
 ## Creating a setting
 All settings are created with `CBA_Settings_fnc_init`. The function can be used anywhere and has local effects ![http://community.bistudio.com/wikidata/images/5/52/effects_local.gif](http://community.bistudio.com/wikidata/images/5/52/effects_local.gif). The function has to be executed on every machine.  
 It is recommended to execute the function via a [CBA XEH preInit event](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)#extended_preinit_eventhandlers). This way you can make sure that the setting is available in the Eden-Editor.  
@@ -82,7 +82,7 @@ Parameters:
     _setting     - Unique setting name. Matches resulting variable name <STRING>
     _settingType - Type of setting. Can be "CHECKBOX", "EDITBOX", "LIST", "SLIDER" or "COLOR" <STRING>
     _title       - Display name or display name + tooltip (optional, default: same as setting name) <STRING, ARRAY>
-    _category    - Category for the settings menu <STRING>
+    _category    - Category for the settings menu + optional sub-category <STRING, ARRAY>
     _valueInfo   - Extra properties of the setting depending of _settingType. See examples below <ANY>
     _isGlobal    - 1: all clients share the same setting, 2: setting can't be overwritten (optional, default: 0) <ARRAY>
     _script      - Script to execute when setting is changed. (optional) <CODE>
@@ -96,6 +96,9 @@ Currently five different setting "types" are supported:
 - __LIST__: A dropdown list. Resulting _value_ can be anything, but only one item can be selected at any time.
 - __COLOR__: Will create a "color picker" setting. The _value_ will be an array representing a color.  
 The array size can be 3 or 4, depending on the passed default value. The fourth element will represent the opacity ("alpha value").
+
+### Optional Sub-Category
+![https://user-images.githubusercontent.com/9376747/34646187-353c22e0-f327-11e7-9be3-4b4b539d34d1.jpg](https://user-images.githubusercontent.com/9376747/34646187-353c22e0-f327-11e7-9be3-4b4b539d34d1.jpg)
 
 ### Setting type specific arguments (`_valueInfo`)
 __CHECKBOX__:
