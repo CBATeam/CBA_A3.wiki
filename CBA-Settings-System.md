@@ -2,11 +2,12 @@
 1.1. [Client Settings](#client-settings)  
 1.2. [Mission Settings](#mission-settings)  
 1.3. [Server Settings](#server-settings)  
-1.4. [Userconfig](#userconfig)  
-1.5. [Export and Import Function](#export-and-import-function)  
-1.6. [Add Settings File To Mission Without CBA](#add-settings-file-to-mission-without-cba)  
-1.7. [Presets System](#presets-system)  
-1.8. [Access Whitelist](#access-whitelist)  
+1.4. [Setting Overwrite Cheat Sheet](#setting-overwrite-cheat-sheet)  
+1.5. [Userconfig](#userconfig)  
+1.6. [Export and Import Function](#export-and-import-function)  
+1.7. [Add Settings File To Mission Without CBA](#add-settings-file-to-mission-without-cba)  
+1.8. [Presets System](#presets-system)  
+1.9. [Access Whitelist](#access-whitelist)  
 
 2. [Create a custom setting for mission or mod](#create-a-custom-setting-for-mission-or-mod)  
 2.1. [Creating a setting](#creating-a-setting)  
@@ -34,6 +35,24 @@ The settings of the server are broadcasted to all clients. The server can be a l
 The servers settings only apply to the server machine and have no influence on the clients by default. They can however be set to overwrite the clients settings by clicking the __Overwrite Clients__ checkbox.  
 If a mission setting is set to overwrite the clients, it also overwrites the server by default. This can be changed by clicking the __Overwrite Mission__ checkbox.  
 In single-player mode, the players machine is the server and has therefore the option to overwrite the mission settings.
+
+## Setting Overwrite Cheat Sheet
+```
+On Server No Force:
+    On Mission No Force:
+        Client > Mission > Server
+    On Mission Force:
+        Mission > Client > Server
+
+On Server 1 Force:
+    On Mission No Force:
+        Server > Client > Mission
+    On Mission Force:
+        Mission > Server > Client
+
+On Server 2 Force:
+    Server > All
+```
 
 ## Userconfig
 Settings can be exported using the _export function_ (described below) and be pasted into an optional file in the userconfig folder. The filepath is `Arma 3\userconfig\cba_settings.sqf`, where "Arma 3" is the games installation folder.  
