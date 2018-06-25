@@ -46,6 +46,8 @@ Returns:
  Returns the current keybind for the action [Array]
 ```
 
+If upCode returns `true`, block all further actions bound to this key, including base game actions.
+
 ### Example
 
 Suppose that you want show your user a hint message every time a key is pressed. First, write the function that will show your hint.
