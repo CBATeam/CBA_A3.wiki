@@ -14,9 +14,9 @@ class CfgWeapons {
             handAction = "My_Bolt_Action_Animation"; // A hand animation played after every shot. Defined in CfgGesturesMale and CfgMovesBasic.
             sound = "My_Bolt_Action_Sound"; // A sound played along the animation. Defined in CfgSounds.
             soundLocation = "LeftHandMiddle1"; // Where the sound is played. Selection on the soldier, not the weapon! Alternative: RightHandMiddle1
-            delay = 0.1; // Delay for sound and hand animation to start after the weapon has been shot, in seconds.
-            onEmpty = 0; // 1: Play sound and animation defined above on the last round, 0: Don't, Default: 1; The sound below is played anyway!
-            hasOptic = 1; // Set to 1 to do optic check with inbuilt optic (no attachment).
+            delay = 0.1; // Delay for sound and hand animation to start after the weapon has been shot, in seconds (default: 0).
+            onEmpty = 0; // 1: Play sound and animation defined above on the last round, 0: don't (default: 1); The sound below is played anyway!
+            hasOptic = 1; // Set to 1 to do optic check with inbuilt optic (no attachment) (default: 0).
             soundEmpty = ""; // Sound played after the last round of the magazine was shot.
             soundLocationEmpty = ""; // Where the sound for the last round is played. Same as soundLocation.
         };
