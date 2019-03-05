@@ -27,11 +27,11 @@ Set `MRT_SwitchItemPrevClass` with the attachment class you want the script to s
 
 Set `MRT_switchItemHintText` with a short text string that describes the mode of operation that the class has (eg. "Laser", "Light", "Red", "Blue" etc.). This is the text that will appear in the in-game hint box when the player switches to this attachment class using the keybind. Can be left empty if you don't want or need a hint box to appear.
 
-Above config entires will **not** cause a dependency on CBA or the referenced mod.
+Above config entries will **not** cause a dependency on CBA or the referenced mod.
 
 The `MRT_SwitchItemNextClass` and `MRT_SwitchItemPrevClass` parameters can be arranged in such a way to provide different control schemes depending on the number of modes that you want your interactive attachment to have. The following graphics show the recommended setup for an attachment with simple binary states (like a laser/light module or flip-over magnifier), cyclable attachment states, or linearly scaling attachment states, but more complicated control schemes can probably be mapped out if you want them.
 
-Colours indicate the ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `MRT_SwitchItemNextClass` and ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `MRT_SwitchItemPrevClass` relationship between classes:
+Colours indicate the ![#f00000](https://placehold.it/15/f00000/000000?text=+) `MRT_SwitchItemNextClass` and ![#0000ff](https://placehold.it/15/0000ff/000000?text=+) `MRT_SwitchItemPrevClass` relationship between classes:
 
 TODO: Add images
 
@@ -40,3 +40,7 @@ TODO: Add images
 Framework also provides `CBA_attachmentSwitched` local event, for additional scripts to be ran upon switching the attachment state.
 
 Arguments: `[UNIT, CURRENT_ATTACHMENT_CLASS, SWITCHING_ATTACHMENT_CLASS, WEAPON_CLASS]`
+
+### Note
+
+You can read more about the original MRT Accessory Functions mod on [BI Forums](https://forums.bohemia.net/forums/topic/171270-mrt-accessory-functions/).
