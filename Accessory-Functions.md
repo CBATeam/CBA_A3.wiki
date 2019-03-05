@@ -33,7 +33,8 @@ The `MRT_SwitchItemNextClass` and `MRT_SwitchItemPrevClass` parameters can be ar
 
 Colours indicate the ![#f00000](https://placehold.it/15/f00000/000000?text=+) `MRT_SwitchItemNextClass` and ![#0000ff](https://placehold.it/15/0000ff/000000?text=+) `MRT_SwitchItemPrevClass` relationship between classes:
 
-TODO: Add images
+![Binary Setup](./resources/AccFncs_Binary.png)
+Binary Setup
 
 ### Switched Event
 
