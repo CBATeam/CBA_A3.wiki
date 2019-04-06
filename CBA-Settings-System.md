@@ -11,7 +11,7 @@
 
 2. [Create a custom setting for mission or mod](#create-a-custom-setting-for-mission-or-mod)  
 2.1. [Creating a setting](#creating-a-setting)  
-2.2. [Arguments of `CBA_Settings_fnc_init`](#arguments-of-cba_settings_fnc_init)  
+2.2. [Arguments of `CBA_fnc_addSettings`](#arguments-of-cba_fnc_addsettings)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.1. [Supported setting types](#supported-setting-types-_settingtype)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.2. [Setting type specific arguments](#setting-type-specific-arguments-_valueinfo)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.3. [Global and local settings](#global-and-local-settings-_isglobal)  
@@ -90,12 +90,12 @@ ___
 
 # Create a custom setting for mission or mod
 ## Creating a setting
-All settings are created with `CBA_Settings_fnc_init`. The function can be used anywhere and has local effects ![http://community.bistudio.com/wikidata/images/5/52/effects_local.gif](http://community.bistudio.com/wikidata/images/5/52/effects_local.gif). The function has to be executed on every machine.  
+All settings are created with `CBA_fnc_addSettings`. The function can be used anywhere and has local effects ![http://community.bistudio.com/wikidata/images/5/52/effects_local.gif](http://community.bistudio.com/wikidata/images/5/52/effects_local.gif). The function has to be executed on every machine.  
 It is recommended to execute the function via a [CBA XEH preInit event](https://github.com/CBATeam/CBA_A3/wiki/Extended-Event-Handlers-(new)#extended_preinit_eventhandlers). This way you can make sure that the setting is available in the Eden-Editor.  
 Settings have a _name_ and a _value_. The _name_ is unique and will be the resulting global variable that can be used in scripts. Since it's a global variable, it must contain a tag.  
 The possible values a setting can take depend on the type of the setting.
 
-## Arguments of `CBA_Settings_fnc_init`
+## Arguments of `CBA_fnc_addSettings`
 ```
 Parameters:
     _setting     - Unique setting name. Matches resulting variable name <STRING>
@@ -178,5 +178,5 @@ The preInit eventhandler creating the setting for the mission or addon:
         params ["_value"];
         setViewDistance _value;
     } // function that will be executed once on mission start and every time the setting is changed.
-] call CBA_Settings_fnc_init;
+] call CBA_fnc_addSettings;
 ```
