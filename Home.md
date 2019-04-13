@@ -24,6 +24,7 @@ What does the name _Community Base Addons_ mean? It is a system that:
 * [Custom Chat Commands](Registering-Custom-Chat-Commands)
 * Joint Rails and weapon attachment modes
 * [Extended Weapon Animations Framework](Weapon-Animations-Framework)
+* [Animated 2D and PIP Optics Framework](Scripted-2D-optics)
 * [Author and Credits system](Author-and-Credits-system) (Displayed during Main Menu and Pause Menu)
 * [Help System](Help-System)
 * [Versioning System](Versioning-System)
