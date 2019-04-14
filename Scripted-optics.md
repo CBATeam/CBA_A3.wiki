@@ -1,6 +1,6 @@
-## Scripted 2D optics
+## Scripted optics
 
-This framework provides support for scripted 2d optics, optics that have animated reticles when shooting the weapon or when changing the magnification of the optic continuously (as opposed to the discrete modes from the base game). 
+This framework provides support for scripted optics, optics that have animated reticles when shooting the weapon or when changing the magnification of the optic continuously (as opposed to the discrete modes from the base game).
 
 This also includes "Picture in Picture" (PIP) optics. These are optics where the background around the scope is drawn unmagnified using the Arma 3 PIP technology. PIP optics are copies of normal 2d or 3d optics with a special optics model with a procedural "render to target" texture.
 
@@ -114,14 +114,14 @@ class CfgWeapons {
         };
         weaponInfoType = "CBA_ScriptedOptic";
 
-        modelOptics = "\x\cba\addons\2doptics\cba_optic_big_90.p3d";
+        modelOptics = "\x\cba\addons\optics\cba_optic_big_90.p3d";
     };
 
     class BWA3_G36A1_pip: BWA3_G36A1 {
         author = "$STR_BWA3_Author";
         scope = 1;
 
-        modelOptics = "\x\cba\addons\2doptics\cba_optic_big_pip.p3d";
+        modelOptics = "\x\cba\addons\optics\cba_optic_big_pip.p3d";
     };
 };
 ```
@@ -131,7 +131,7 @@ Notes:
 - `scope` has to be set to private (= 1) for the pip variant of the weapon.
 - `class CBA_ScriptedOptic` is optional and only needed if this should be a scripted 2d optic as well.
 - The `weaponInfoType` has to be set to `CBA_ScriptedOptic` (or `CBA_ScriptedOptic_zooming`).
-- The `modelOptics` has to have a face assigned with a procedural texture named `#(argb,512,512,1)r2t(cba_2doptics_rendertarget0,1)`, e.g. `\x\cba\addons\2doptics\cba_optic_small_pip.p3d` or `\x\cba\addons\2doptics\cba_optic_big_pip.p3d`, or a custom made model.
+- The `modelOptics` has to have a face assigned with a procedural texture named `#(argb,512,512,1)r2t(cba_optics_rendertarget0,1)`, e.g. `\x\cba\addons\optics\cba_optic_small_pip.p3d` or `\x\cba\addons\optics\cba_optic_big_pip.p3d`, or a custom made model.
 
 </details>
 
@@ -185,7 +185,7 @@ class CfgWeapons {
         weaponInfoType = "CBA_ScriptedOptic";
 
         class ItemInfo: InventoryOpticsItem_Base_F {
-            modelOptics = "\x\cba\addons\2doptics\cba_optic_big_90.p3d";
+            modelOptics = "\x\cba\addons\optics\cba_optic_big_90.p3d";
         };
     };
 
@@ -194,7 +194,7 @@ class CfgWeapons {
         scope = 1;
 
         class ItemInfo: ItemInfo {
-            modelOptics = "\x\cba\addons\2doptics\cba_optic_big_pip.p3d";
+            modelOptics = "\x\cba\addons\optics\cba_optic_big_pip.p3d";
         };
     };
 };
@@ -205,7 +205,7 @@ Notes:
 - `scope` has to be set to private (= 1) for the pip variant of the optic.
 - `class CBA_ScriptedOptic` is optional and only needed if this should be a scripted 2d optic as well.
 - The `weaponInfoType` has to be set to `CBA_ScriptedOptic` (or `CBA_ScriptedOptic_zooming`).
-- The `modelOptics` has to have a face assigned with a procedural texture named `#(argb,512,512,1)r2t(cba_2doptics_rendertarget0,1)`, e.g. `\x\cba\addons\2doptics\cba_optic_small_pip.p3d` or `\x\cba\addons\2doptics\cba_optic_big_pip.p3d`, or a custom made model.
+- The `modelOptics` has to have a face assigned with a procedural texture named `#(argb,512,512,1)r2t(cba_optics_rendertarget0,1)`, e.g. `\x\cba\addons\optics\cba_optic_small_pip.p3d` or `\x\cba\addons\optics\cba_optic_big_pip.p3d`, or a custom made model.
 
 </details>
 
@@ -293,7 +293,7 @@ class CfgWeapons {
         class CBA_ScriptedOptic: BWA3_G36CarryHandleScriptedOptic_base {};
         weaponInfoType = "CBA_ScriptedOptic";
 
-        modelOptics = "\x\cba\addons\2doptics\cba_optic_big_90.p3d";
+        modelOptics = "\x\cba\addons\optics\cba_optic_big_90.p3d";
 
         class OpticsModes {
             class Scope: BWA3_G36CarryHandleScope_base {};
@@ -308,7 +308,7 @@ class CfgWeapons {
     class BWA3_G36A2_pip: BWA3_G36A2 {
         author = "$STR_BWA3_Author";
         scope = 1;
-        modelOptics = "\x\cba\addons\2doptics\cba_optic_big_pip.p3d";
+        modelOptics = "\x\cba\addons\optics\cba_optic_big_pip.p3d";
     };
 
     // the cqb optic
@@ -337,7 +337,7 @@ class CfgWeapons {
         weaponInfoType = "RscWeaponZeroing";
 
         class ItemInfo: ItemInfo {
-            modelOptics = "\x\cba\addons\2doptics\cba_optic_big_90.p3d";
+            modelOptics = "\x\cba\addons\optics\cba_optic_big_90.p3d";
 
             class OpticsModes: OpticsModes {
                 class Scope: BWA3_G36CarryHandleScope_base {};
@@ -352,7 +352,7 @@ class CfgWeapons {
         scope = 1;
 
         class ItemInfo: ItemInfo {
-            modelOptics = "\x\cba\addons\2doptics\cba_optic_big_pip.p3d";
+            modelOptics = "\x\cba\addons\optics\cba_optic_big_pip.p3d";
         };
     };
 };
@@ -388,16 +388,16 @@ class CfgWeapons {
         weaponInfoType = "CBA_ScriptedOptic_zooming";
 
         class ItemInfo: InventoryOpticsItem_Base_F {
-            modelOptics = "\x\cba\addons\2doptics\cba_optic_big_90.p3d";
+            modelOptics = "\x\cba\addons\optics\cba_optic_big_90.p3d";
 
             class OpticsModes {
                 class Scope {
                     // insert scope optic mode config
-                    opticsZoomMin = "8 call (uiNamespace getVariable 'cba_2doptics_fnc_setOpticMagnificationHelper')";
-                    opticsZoomMax = "1.1 call (uiNamespace getVariable 'cba_2doptics_fnc_setOpticMagnificationHelper')";
-                    opticsZoomInit = "1.1 call (uiNamespace getVariable 'cba_2doptics_fnc_setOpticMagnificationHelper')";
+                    opticsZoomMin = "8 call (uiNamespace getVariable 'cba_optics_fnc_setOpticMagnificationHelper')";
+                    opticsZoomMax = "1.1 call (uiNamespace getVariable 'cba_optics_fnc_setOpticMagnificationHelper')";
+                    opticsZoomInit = "1.1 call (uiNamespace getVariable 'cba_optics_fnc_setOpticMagnificationHelper')";
                     discreteDistance[] = {100,200,300,400,500,600,700,800,900,1000,1100,1200};
-                    discreteDistanceInitIndex = "2 call (uiNamespace getVariable 'cba_2doptics_fnc_setOpticMagnificationHelperZeroing')";
+                    discreteDistanceInitIndex = "2 call (uiNamespace getVariable 'cba_optics_fnc_setOpticMagnificationHelperZeroing')";
                 };
             };
         };
@@ -406,8 +406,7 @@ class CfgWeapons {
 ```
 
 Notes:
-- `cba_2doptics_fnc_setOpticMagnificationHelper` and `cba_2doptics_fnc_setOpticMagnificationHelperZeroing` are mandatory to keep magnification when switching between optic modes.
+- `cba_optics_fnc_setOpticMagnificationHelper` and `cba_optics_fnc_setOpticMagnificationHelperZeroing` are mandatory to keep magnification when switching between optic modes.
 - `weaponInfoType` has to be set to `CBA_ScriptedOptic_zooming` instead of `CBA_ScriptedOptic`.
 
 </details>
-
