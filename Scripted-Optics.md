@@ -1,4 +1,4 @@
-## Scripted optics
+## Scripted Optics
 
 This framework provides support for scripted optics, optics that have animated reticles when shooting the weapon or when changing the magnification of the optic continuously (as opposed to the discrete modes from the base game).
 
