@@ -45,6 +45,7 @@ class CfgWeapons {
 
         magazines[] = {"BWA3_PzF3_Tandem"};
         magazineReloadTime = 0.1;
+        reloadMagazineSound[] = {"",1,1};
 
         class EventHandlers {
             fired = "_this call CBA_fnc_firedDisposable"; // this weapon eventhandler is required!
