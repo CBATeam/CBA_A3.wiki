@@ -41,7 +41,7 @@ class CfgWeapons {
         author = "$STR_BWA3_Author";
         scope = 1;
         scopeArsenal = 1;
-        baseWeapon = "BWA3_PzF3";
+        baseWeapon = "BWA3_PzF3_Loaded";
 
         magazines[] = {"BWA3_PzF3_Tandem"};
         magazineReloadTime = 0.1;
