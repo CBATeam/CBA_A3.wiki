@@ -24,10 +24,9 @@ class CfgMagazines {
     class CA_LauncherMagazine;
     class BWA3_PzF3_Tandem: CA_LauncherMagazine {
         author = "$STR_BWA3_Author";
-        scope = 1;
+        scope = 2;
 
         mass = LAUNCHER_MAGAZINE_MASS;
-        allowedSlots[] = {};
     };
 };
 
