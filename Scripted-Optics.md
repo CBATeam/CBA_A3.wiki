@@ -410,3 +410,214 @@ Notes:
 - `weaponInfoType` has to be set to `CBA_ScriptedOptic_zooming` instead of `CBA_ScriptedOptic`.
 
 </details>
+
+## Debug Reticle
+
+This script can be used from debug console to draw a reticle with correct mildots depending on the current magnification.
+
+<details><summary>Click to expand</summary>
+
+```sqf
+private _unit = call CBA_fnc_currentUnit;
+_unit addPrimaryWeaponItem "CBA_optic_debug";
+_unit switchCamera "GUNNER";
+
+private _debugReticle = uiNamespace getVariable ["CBA_debugReticle", displayNull];
+
+if (!isNull _debugReticle) exitWith {
+    "CBA_debugReticle" cutText ["", "PLAIN"];
+    false
+};
+
+"CBA_debugReticle" cutRsc ["RscTitleDisplayEmpty", "PLAIN", 0, false];
+private _display = uiNamespace getVariable "RscTitleDisplayEmpty";
+uiNamespace setVariable ["CBA_debugReticle", _display];
+
+private _vignette = _display displayCtrl 1202;
+_vignette ctrlShow false;
+
+// crosshair
+private _horizontalBar = _display ctrlCreate ["RscText", -1];
+_horizontalBar ctrlSetBackgroundColor [1,0,0,0.5];
+
+private _width = safezoneW;
+private _height = pixelH;
+private _left = safezoneX;
+private _top = 0.5 - pixelH/2;
+
+_horizontalBar ctrlSetPosition [_left, _top, _width, _height];
+_horizontalBar ctrlCommit 0;
+
+private _verticalBar = _display ctrlCreate ["RscText", -1];
+_verticalBar ctrlSetBackgroundColor [1,0,0,0.5];
+
+_width = pixelW;
+_height = safezoneH;
+_left = 0.5 - pixelW/2;
+_top = safezoneY;
+
+_verticalBar ctrlSetPosition [_left, _top, _width, _height];
+_verticalBar ctrlCommit 0;
+
+// mildots
+private _mildots = [];
+_display setVariable ["CBA_debugReticle_mildots", _mildots];
+
+for "_i" from 1 to 200 do {
+    private _mildot = _display ctrlCreate ["RscText", -1];
+    _mildot ctrlSetBackgroundColor [1,0,0,0.5];
+    _mildot ctrlSetPosition [0,0,0,0];
+    _mildot ctrlCommit 0;
+
+    _mildots pushBack _mildot;
+};
+
+// magnification
+private _magnification = _display ctrlCreate ["RscText", -1];
+_magnification ctrlSetTextColor [1,0,0,2/3];
+
+_width = safezoneW/30;
+_height = safezoneH/30*(getResolution select 4);
+_left = 0.5 + safezoneW/12 - _width/2;
+_top = 0.5 - safezoneH/12*(getResolution select 4) - _height/2;
+
+_magnification ctrlSetPosition [_left, _top, _width, _height];
+_magnification ctrlCommit 0;
+
+_display setVariable ["CBA_debugReticle_magnification", _magnification];
+
+// draw script
+private _script = _display ctrlCreate ["RscMapControl", -1];
+
+_script ctrlSetPosition [0,0,0,0];
+_script ctrlCommit 0;
+
+_script ctrlAddEventHandler ["Draw", {
+    params ["_control"];
+    private _display = ctrlParent _control;
+
+    private _zoom = 0.25 call CBA_fnc_getFOV select 1;
+    private _start = AGLToASL positionCameraToWorld [0,0,0];
+    private _end = AGLToASL positionCameraToWorld [0,0,1000];
+    private _dir = _end vectorDiff _start;
+
+    private _vDir = _start vectorFromTo _end;
+    private _vLat = vectorNormalized (_vDir vectorCrossProduct [0,0,1]);
+    private _vUp = _vDir vectorCrossProduct _vLat;
+
+    // mildots
+    private _mildots = _display getVariable "CBA_debugReticle_mildots";
+
+    private _width = safezoneW/150*_zoom;
+    private _height = safezoneH/150*_zoom*(getResolution select 4);
+    private _left = 0.5 - _width/2;
+    private _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vLat, -5*(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _top = (worldToScreen ASLToAGL _milpos select 1) - pixelH/2;
+
+        _x ctrlSetPosition [_left, _top, _width, pixelH];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [0,10]);
+
+    _width = safezoneW/500*_zoom;
+    _height = safezoneH/500*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vLat, -(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _top = (worldToScreen ASLToAGL _milpos select 1) - pixelH/2;
+
+        _x ctrlSetPosition [_left, _top, _width, pixelH];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [10,40]);
+
+    _width = safezoneW/150*_zoom;
+    _height = safezoneH/150*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vUp, -5*(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _left = (worldToScreen ASLToAGL _milpos select 0) - pixelW/2;
+
+        _x ctrlSetPosition [_left, _top, pixelW, _height];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [50,10]);
+
+    _width = safezoneW/500*_zoom;
+    _height = safezoneH/500*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vUp, -(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _left = (worldToScreen ASLToAGL _milpos select 0) - pixelW/2;
+
+        _x ctrlSetPosition [_left, _top, pixelW, _height];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [60,40]);
+
+    _width = safezoneW/150*_zoom;
+    _height = safezoneH/150*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vUp, 5*(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _left = (worldToScreen ASLToAGL _milpos select 0) - pixelW/2;
+
+        _x ctrlSetPosition [_left, _top, pixelW, _height];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [100,10]);
+
+    _width = safezoneW/500*_zoom;
+    _height = safezoneH/500*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vUp, (360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _left = (worldToScreen ASLToAGL _milpos select 0) - pixelW/2;
+
+        _x ctrlSetPosition [_left, _top, pixelW, _height];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [110,40]);
+
+    _width = safezoneW/150*_zoom;
+    _height = safezoneH/150*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vLat, 5*(360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _top = (worldToScreen ASLToAGL _milpos select 1) - pixelH/2;
+
+        _x ctrlSetPosition [_left, _top, _width, pixelH];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [150,10]);
+
+    _width = safezoneW/500*_zoom;
+    _height = safezoneH/500*_zoom*(getResolution select 4);
+    _left = 0.5 - _width/2;
+    _top = 0.5 - _height/2;
+
+    {
+        private _milpos = _start vectorAdd ([_dir, _vLat, (360/2000/pi)*(_forEachIndex + 1)] call CBA_fnc_vectRotate3D);
+        private _top = (worldToScreen ASLToAGL _milpos select 1) - pixelH/2;
+
+        _x ctrlSetPosition [_left, _top, _width, pixelH];
+        _x ctrlCommit 0;
+    } forEach (_mildots select [160,40]);
+
+    // magnification
+    private _magnification = _display getVariable "CBA_debugReticle_magnification";
+    _magnification ctrlSetText format ["%1x", _zoom toFixed 1];
+}];
+
+true
+```
+
+</details>
