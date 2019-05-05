@@ -419,7 +419,6 @@ This script can be used from debug console to draw a reticle with correct mildot
 
 ```sqf
 private _unit = call CBA_fnc_currentUnit;
-_unit addPrimaryWeaponItem "CBA_optic_debug";
 _unit switchCamera "GUNNER";
 
 private _debugReticle = uiNamespace getVariable ["CBA_debugReticle", displayNull];
