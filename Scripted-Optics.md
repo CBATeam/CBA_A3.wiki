@@ -87,10 +87,6 @@ reticleDetailTextures[] = {
 ```
 - `hideRedDotMagnification`: Hide generic red dot texture above this magnification.
 - `fadeReticleInterval[] = {start,end};`: Fade reticle from start magnification to completely disappear at end magnification.
-- `manualReticleNightSwitch`: If set to 1, the reticle is switched to the 
-- `reticleSafezoneSize`
-- `hidePeripheralVision`
-
 
 ## Example configs
 
