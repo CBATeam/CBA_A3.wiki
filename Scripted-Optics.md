@@ -37,6 +37,7 @@ class CfgWeapons {
 - `manualReticleNightSwitch`: If set to 1, the reticle must be switched manually to the illuminated version. Default keyind for that action is Numpad 0. Default: 0 (automatic switch to illuminated reticle in darkness) _(requires CBA_A3 v3.11.2)_
 - `reticleSafezoneSize`: The "Safezone" is the area at the center of the screen where the reticle is rendered. Default 0.84. _(requires CBA_A3 v3.11.2)_
 - `hidePeripheralVision`: If set to 1, the area outside of the optic body texture is blacked out. _(requires CBA_A3 v3.11.2)_
+- `opticsPPEffects[]`: Array of optics effect classes from `CfgOpticsEffect` that should be in effect when using the optic. Radblur effect and a few others require the PP setting to be enabled in the video options.
 
 ### Config entries for `CBA_ScriptedOptic`
 - `reticleTexture`: texture of the reticle
