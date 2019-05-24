@@ -105,6 +105,7 @@ Parameters:
     _valueInfo   - Extra properties of the setting depending of _settingType. See examples below <ANY>
     _isGlobal    - 1: all clients share the same setting, 2: setting can't be overwritten (optional, default: 0) <ARRAY>
     _script      - Script to execute when setting is changed. (optional) <CODE>
+    _needRestart - Setting will be marked as needing mission restart after being changed. (optional, default false) <BOOL>
 ```
 
 ### Supported setting types (`_settingType`)
@@ -155,6 +156,9 @@ Alternatively it's possible to add a CBA eventhandler that will fire when any se
     systemChat format ["%1 = %2", _setting, _value];
 }] call CBA_fnc_addEventHandler;
 ```
+
+### Setting requires mission restart (`_needsRestart`)
+Optional flag to mark a setting that only takes updated effect after a mission restart. Will display a marker in the settings menu.
 
 ## Example - Custom view distance slider
 Files in the mission folder:  
