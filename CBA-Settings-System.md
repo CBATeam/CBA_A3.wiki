@@ -157,7 +157,7 @@ Alternatively it's possible to add a CBA eventhandler that will fire when any se
 }] call CBA_fnc_addEventHandler;
 ```
 
-### Setting requires mission restart (`_needsRestart`)
+### Setting requires mission restart (`_needRestart`)
 Optional flag to mark a setting that only takes updated effect after a mission restart. Will display a marker in the settings menu.
 
 ## Example - Custom view distance slider
