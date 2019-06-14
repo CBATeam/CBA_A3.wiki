@@ -10,7 +10,7 @@ The necessary config entries are shown below. Some of these are required for the
 
 This framework is not compiled or executed when no compatible launchers are in your mod set. CBA provides no such launchers.
 
-### Config examples
+### Config example 1
 
 ```cpp
 #define LAUNCHER_MASS 80
@@ -79,6 +79,77 @@ class CfgWeapons {
         class WeaponSlotsInfo: WeaponSlotsInfo {
             mass = LAUNCHER_MASS;
         };
+    };
+};
+```
+
+### Config example 2
+
+- Disposable launcher backwards compatible with missions and vehicles that already use the weapon classname for object cargo.
+
+```cpp
+class CBA_DisposableLaunchers {
+    ACE_launch_NLAW_ready_F[] = {"launch_NLAW_F","ACE_launch_NLAW_used_F"};
+};
+
+class CfgWeapons {
+    class Launcher;
+    class Launcher_Base_F: Launcher {
+        class WeaponSlotsInfo;
+    };
+
+    class launch_NLAW_F: Launcher_Base_F {
+        scope = 2;
+        scopeArsenal = 2;
+        baseWeapon = "launch_NLAW_F";
+
+        magazines[] = {"CBA_FakeLauncherMagazine"};
+        magazineReloadTime = 0.1;
+        reloadMagazineSound[] = {"",1,1};
+
+        class WeaponSlotsInfo: WeaponSlotsInfo {
+            mass = 180; // launcher 100, magazine 80
+        };
+    };
+
+    class ACE_launch_NLAW_ready_F: launch_NLAW_F {
+        author = ECSTRING(common,ACETeam);
+        scope = 1;
+        scopeArsenal = 1;
+        baseWeapon = "launch_NLAW_F";
+
+        magazines[] = {"NLAW_F"};
+
+        class EventHandlers {
+            fired = "_this call CBA_fnc_firedDisposable"; // this weapon eventhandler is required!
+        };
+
+        class WeaponSlotsInfo: WeaponSlotsInfo {
+            mass = 100;
+        };
+    };
+
+    class ACE_launch_NLAW_used_F: launch_NLAW_F {
+        author = ECSTRING(common,ACETeam);
+        scope = 1;
+        scopeArsenal = 1;
+        baseWeapon = "ACE_launch_NLAW_used_F";
+
+        displayName = CSTRING(UsedTube);
+        descriptionShort = CSTRING(UsedTubeDescription);
+        weaponPoolAvailable = 0;
+
+        class WeaponSlotsInfo: WeaponSlotsInfo {
+            mass = 100;
+        };
+    };
+};
+
+class CfgMagazines {
+    class CA_LauncherMagazine;
+    class NLAW_F: CA_LauncherMagazine {
+        scope = 1;
+        allowedSlots[] = {};
     };
 };
 ```
