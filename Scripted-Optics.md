@@ -35,7 +35,6 @@ class CfgWeapons {
 - `bodyTextureNight`: texture of the scope body in darkness, optional (falls back to `bodyTexture`)
 - `bodyTextureSize`: scope body texture scale factor (> 1 bigger, < 1 smaller)
 - `manualReticleNightSwitch`: If set to 1, the reticle must be switched manually to the illuminated version. Default keyind for that action is Numpad 0. Default: 0 (automatic switch to illuminated reticle in darkness) _(requires CBA_A3 v3.11.2)_
-- `reticleSafezoneSize`: The "Safezone" is the area at the center of the screen where the reticle is rendered. Default 0.84. _(requires CBA_A3 v3.11.2)_
 - `hidePeripheralVision`: If set to 1, the area outside of the optic body texture is blacked out. _(requires CBA_A3 v3.11.2)_
 - `opticsPPEffects[]`: Array of optics effect classes from `CfgOpticsEffect` that should be in effect when using the optic. Radblur effect and a few others require the PP setting to be enabled in the video options.
 
@@ -78,6 +77,7 @@ maxMagnificationReticleScale[] = {25,5*1.026};
 ```
 - These mean the reticle texture is scaled to `1.026` at 5x magnification and to `5*1.026` at 25x magnification. Should be proportional. Not necessarily the minimum and maximum magnification of the optic, just two fixed points preferably far apart.
 
+- `reticleSafezoneSize`: The "Safezone" is the area at the center of the screen where the reticle is rendered. Default 0.84. _(requires CBA_A3 v3.11.2)_
 - `reticleDetailTextures[]`: texture LODs for different optic magnifications (to keep image sharp)
 ```cpp
 reticleDetailTextures[] = {
