@@ -8,7 +8,7 @@ In Multiplayer, the versions are compared between server and clients, and warnin
 
 Define the required macros and use them in `CfgPatches` section of `MyMod`'s `config.cpp`
 ```cpp
-#define VERSION 1.0 // Must be a floating-point number (1 separator)
+#define VERSION 1.0 // Should be a floating-point number (1 separator)
 #define VERSION_STR 1.0.1 // Since CBA v3.13.0
 #define VERSION_AR 1,0,1
 
@@ -23,7 +23,7 @@ Or alternatively without macros:
 ```cpp
 class CfgPatches {
     class MyMod_main {
-        version = 1.0; // Must be a floating-point number (1 separator)
+        version = 1.0; // Should be a floating-point number (1 separator)
         versionStr = "1.0.1";
         versionAr[] = {1, 0, 1};
     };
