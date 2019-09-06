@@ -58,21 +58,3 @@ class CfgSettings {
     };
 };
 ```
-
-
-# Shared version display (optional)
-
-Aimed at saving space on the main menu. You find this at the Main menu, right-down. It cycles between version numbers for any mods added to the system.
-
-Operation: Mouse over to temporarily pause cycling. Left click to cycle forward. Right click to cycle back. Double click to perform currently displayed mod's action, if any.
-
-## Implementation
-
-- `versionDesc` - String for Display Name. Add to the cycling display of mod names and versions on the main menu.
-- `versionAct` - String for Code, optional. Add a double click action using `MouseButtonDblClick`. Leave empty (`""`) or omit if not used.
-
-Example `CfgPatches` entries from the ACE3 mod:
-```cpp
-versionDesc = "ACE3";
-versionAct = "call compile preprocessFileLineNumbers 'z\ace\addons\common\init_versionTooltip.sqf'";
-```
