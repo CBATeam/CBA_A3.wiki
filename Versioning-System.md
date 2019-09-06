@@ -74,5 +74,5 @@ Operation: Mouse over to temporarily pause cycling. Left click to cycle forward.
 Example `CfgPatches` entries from the ACE3 mod:
 ```cpp
 versionDesc = "ACE3";
-versionAct = "call compile preprocessFileLineNumbers 'x\ace\addons\common\init_versionTooltip.sqf'";
+versionAct = "call compile preprocessFileLineNumbers 'z\ace\addons\common\init_versionTooltip.sqf'";
 ```
