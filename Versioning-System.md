@@ -6,40 +6,56 @@ In Multiplayer, the versions are compared between server and clients, and warnin
 
 ## Implementation
 
-Add to your config.cpp, MyMod_main's CfgPatches section:
+Define the required macros and use them in `CfgPatches` section of `MyMod`'s `config.cpp`
+```cpp
+#define VERSION 1.0 // Must be a floating-point number (1 separator)
+#define VERSION_STR 1.0.1
+#define VERSION_AR 1,0,1
+
+class CfgPatches {
+    class MyMod_main {
+        VERSION_CONFIG;
+    };
+};
 ```
-version = 1.0; // Must be a floating-point number (1 separator)
-versionStr = "1.0.1";
-versionAr[] = {1, 0, 1};
+
+Or alternatively without macros:
+```cpp
+class CfgPatches {
+    class MyMod_main {
+        version = 1.0; // Must be a floating-point number (1 separator)
+        versionStr = "1.0.1";
+        versionAr[] = {1, 0, 1};
+    };
+};
 ```
 
 To register the mod with the CBA Versioning System:
-```
+```cpp
 class CfgSettings {
-   class CBA {
-      class Versioning {
-         // This registers MyMod with the versioning system and looks for version info at CfgPatches -> MyMod_main
-         class MyMod {
-           // Optional: Manually specify the Main Addon for this mod
-           //main_addon = "MyModAddon"; // Uncomment and specify this to manually define the Main Addon (CfgPatches entry) of the mod
+    class CBA {
+        class Versioning {
+            // This registers MyMod with the versioning system and looks for version info at CfgPatches -> MyMod_main
+            class MyMod {
+                // Optional: Manually specify the Main Addon for this mod
+                main_addon = "MyModAddon";
 
-           // Optional: Add a custom handler function triggered upon version mismatch
-           //handler = "myMod_fnc_mismatch"; // Adds a custom script function that will be triggered on version mismatch. Make sure this function is compiled at a called preInit, not spawn/execVM
+                // Optional: Add a custom handler function triggered upon version mismatch
+                // Make sure this function is compiled in preInit, not spawn/execVM
+                handler = "myMod_fnc_mismatch";
 
-           // Optional: Dependencies
-           // Example: Dependency on CBA
-           /*
-            class Dependencies {
-               CBA[] = {"cba_main", {0,8,0}, "true"};
+                // Optional: Dependencies
+                // Example: Dependency on CBA
+                class Dependencies {
+                    CBA[] = {"cba_main", {0, 8, 0}, "true"};
+                };
+
+                // Optional: Removed addons Upgrade registry
+                // Example: myMod_addon1 was removed and it's important the user doesn't still have it loaded
+                removed[] = {"myMod_addon1"};
             };
-           */
-
-           // Optional: Removed addons Upgrade registry
-           // Example: myMod_addon1 was removed and it's important the user doesn't still have it loaded
-           //removed[] = {"myMod_addon1"};
-         };
-      };
-   };
+        };
+    };
 };
 ```
 
@@ -52,11 +68,11 @@ Operation: Mouse over to temporarily pause cycling. Left click to cycle forward.
 
 ## Implementation
 
-* `versionDesc` - String for Display Name. Add to the cycling display of mod names and versions on the main menu.
-* `versionAct` - String for Code, optional. Add a double click action using `MouseButtonDblClick`. Leave empty (`""`) or omit if not used.
+- `versionDesc` - String for Display Name. Add to the cycling display of mod names and versions on the main menu.
+- `versionAct` - String for Code, optional. Add a double click action using `MouseButtonDblClick`. Leave empty (`""`) or omit if not used.
 
-Example `CfgPatches` entries from the A.C.E. mod:
-```
-versionDesc = "A.C.E.";
-versionAct = "['MAIN',_this] execVM 'x\ace\addons\main\about.sqf';";
+Example `CfgPatches` entries from the ACE3 mod:
+```cpp
+versionDesc = "ACE3";
+versionAct = "call compile preprocessFileLineNumbers 'x\ace\addons\common\init_versionTooltip.sqf'";
 ```
