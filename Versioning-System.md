@@ -1,15 +1,16 @@
 # Versioning System
 
-The versioning system allows you to register your mod, incl version.
+The versioning system allows you to register your mod, including version.
+
 In Multiplayer, the versions are compared between server and clients, and warnings are displayed when mismatches have been detected.
 
 ## Implementation
 
 Add to your config.cpp, MyMod_main's CfgPatches section:
 ```
-version = 1.0.1;
+version = 1.0; // Must be a floating-point number (1 separator)
 versionStr = "1.0.1";
-versionAr[] = {1,0,1};
+versionAr[] = {1, 0, 1};
 ```
 
 To register the mod with the CBA Versioning System:
@@ -29,7 +30,7 @@ class CfgSettings {
            // Example: Dependency on CBA
            /*
             class Dependencies {
-               CBA[]={"cba_main", {0,8,0}, "true"};
+               CBA[] = {"cba_main", {0,8,0}, "true"};
             };
            */
 
@@ -46,14 +47,15 @@ class CfgSettings {
 # Shared version display (optional)
 
 Aimed at saving space on the main menu. You find this at the Main menu, right-down. It cycles between version numbers for any mods added to the system.
+
 Operation: Mouse over to temporarily pause cycling. Left click to cycle forward. Right click to cycle back. Double click to perform currently displayed mod's action, if any.
 
 ## Implementation
 
 * `versionDesc` - String for Display Name. Add to the cycling display of mod names and versions on the main menu.
-* `versionAct` - String for Code, optional. Add a double click action using MouseButtonDblClick. Leave empty ("") or omit if not used.
+* `versionAct` - String for Code, optional. Add a double click action using `MouseButtonDblClick`. Leave empty (`""`) or omit if not used.
 
-Example CfgPatches entries from the A.C.E. mod:
+Example `CfgPatches` entries from the A.C.E. mod:
 ```
 versionDesc = "A.C.E.";
 versionAct = "['MAIN',_this] execVM 'x\ace\addons\main\about.sqf';";
