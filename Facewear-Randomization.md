@@ -27,5 +27,5 @@ class CfgVehicles {
 ## Disable Randomization
 
 Additionally, Facewear Randomization supports the following ways of disabling randomization on a given unit or class:
-- `disableRandomization[]` mission config
-- `"BIS_enableRandomization"` variable on unit
+- Mission config: [`disableRandomization[]`](https://community.bistudio.com/wiki/Description.ext#disableRandomization)
+- Unit variable: `UNIT setVariable ["BIS_enableRandomization", false];`
