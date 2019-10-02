@@ -93,7 +93,7 @@ __Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
 ```
 ___
 * `"group"`: This event will be executed when the player's group changes.  
-__Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
+__Parameters:__ [`_playerUnit` \<OBJECT\>, `_oldGroup` \<GROUP\>]
 ```sqf
 ["group", {
     params ["_unit", "_oldGroup"];
@@ -103,7 +103,7 @@ __Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
 ```
 ___
 * `"leader"`: This event will be executed when the leader of the player's group changed.  
-__Parameters:__ [`_playerUnit` \<OBJECT\>, `_isMapShown` \<BOOLEAN\>]
+__Parameters:__ [`_playerUnit` \<OBJECT\>, `_oldLeader` \<OBJECT\>]
 ```sqf
 ["leader", {
     params ["_unit", "_oldLeader"];
