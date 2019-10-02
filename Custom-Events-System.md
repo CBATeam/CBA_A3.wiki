@@ -90,7 +90,6 @@ CBA has a number of events that it routinely raises and any script can add a han
 
 ["CBA_attachmentSwitched", {
     params ["_unit", "_oldItem", "_newItem", "_currentWeaponType"];
-
     systemChat "Attachment Switched by script";
 }] call CBA_fnc_addEventHandler;
 ```
