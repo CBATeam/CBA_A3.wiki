@@ -68,19 +68,19 @@ CBA has a number of events that it routinely raises and any script can add a han
 
 ```sqf
 ["CBA_loadingScreenDone", {
-    systemChat "Loading Screen Done";
+    systemChat "Loading Screen Done.";
 }] call CBA_fnc_addEventHandler;
 
 ["CBA_layoutEditorSaved", {
-    systemChat "Layout Editor Saved";
+    systemChat "Layout Editor Saved.";
 }] call CBA_fnc_addEventHandler;
 
 ["CBA_beforeSettingsInitialized", {
-    diag_log text "Before Settings Initialized";
+    diag_log text "Before Settings Initialized.";
 }] call CBA_fnc_addEventHandler;
 
 ["CBA_SettingsInitialized", {
-    diag_log text "Settings Initialized";
+    diag_log text "Settings Initialized.";
 }] call CBA_fnc_addEventHandler;
 
 ["CBA_SettingChanged", {
@@ -90,7 +90,7 @@ CBA has a number of events that it routinely raises and any script can add a han
 
 ["CBA_attachmentSwitched", {
     params ["_unit", "_oldItem", "_newItem", "_currentWeaponType"];
-    systemChat "Attachment Switched by script";
+    systemChat "Attachment Switched by script.";
 }] call CBA_fnc_addEventHandler;
 ```
 
