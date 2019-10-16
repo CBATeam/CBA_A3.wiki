@@ -1,4 +1,4 @@
-_requires CBA_A3 v3.6.0 or later_
+_Requires CBA_A3 v3.6.0 or later._
 
 Up to 20 joystick buttons can be indirectly bound to key actions from addons.
 
