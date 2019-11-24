@@ -45,6 +45,7 @@ Download:
  * [GitHub](https://github.com/CBATeam/CBA_A3/releases/latest)
  * [Armaholic](http://www.armaholic.com/page.php?id=18768)
  * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
+ * [Steam Workshop Nightly Build](https://steamcommunity.com/sharedfiles/filedetails/?id=1920404324)
 
 Use:
 * [Installation](Installation)
