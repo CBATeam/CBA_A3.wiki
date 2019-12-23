@@ -4,7 +4,7 @@ By submitting content to CBA you are not giving up any rights for your work. CBA
 
 ## Critera for new content
 
-### Is the content appropriate for CBA?
+### Appropriate for CBA?
 
 * CBA accepts only SQF functions and preprocessor macros as of this time. Extensions will not be accepted.
 * Content must be sufficiently generic to be useful to a significant proportion of developers. Nothing can be mod-specific, such as features purely usable by ACE3.
@@ -12,7 +12,7 @@ By submitting content to CBA you are not giving up any rights for your work. CBA
 
 If you want to know if something is appropriate, please ask us.
 
-### Quality standards
+### Quality Standards
 
 Not only must the submission be _fit for purpose_, but it must also adhere to certain standards:
 
