@@ -621,3 +621,13 @@ true
 ```
 
 </details>
+
+## Enabling the system
+
+The `cba_optics` component is [disabled by default](https://github.com/CBATeam/CBA_A3/blob/master/addons/optics/XEH_preStart.sqf#L6-L8). There has to be at least one entry in either `CBA_PIPItems` or `CBA_CarryHandleTypes` for scripted optics to work.
+
+```hpp
+class CBA_PIPItems {
+    BWA3_enable = "-";
+};
+```
