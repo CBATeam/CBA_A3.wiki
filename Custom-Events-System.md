@@ -98,15 +98,15 @@ CBA has a number of events that it routinely raises and any script can add a han
 
 ### MP sideChat
 
-`sideChat`> is a command that only has an effect on clients, so rather than check whether we are on a client in the handler, it is best to only add handlers on client machines:
-```
+`sideChat` is a command that only has an effect on clients, so rather than check whether we are on a client in the handler, it is best to only add handlers on client machines:
+```sqf
 if (hasInterface) then {
     ["mySideChat", { (_this select 0) sideChat (_this select 1) }] call CBA_fnc_addEventHandler;
 };
 ```
 
 Later, we want everyone to see a `sideChat` message:
-```
+```sqf
 ["mySideChat", [player, "Hello, nerds!"]] call CBA_fnc_globalEvent;
 ```
 
@@ -115,14 +115,14 @@ Later, we want everyone to see a `sideChat` message:
 There is no requirement to pass parameters with the event. If no parameters are passed, then the receiving handler will not be passed `_this`.
 
 Since we only want to create the vehicle on the server, it makes sense to only add a handler on the server:
-```
+```sqf
 if (isServer) then {
     ["mySummonUAZ", { "uaz" createVehicle (getMarkerPos "base") }] call CBA_fnc_addEventHandler;
 };
 ```
 
 Later, the player wants to create a UAZ (perhaps via an action) and runs:
-```
+```sqf
 ["mySummonUAZ"] call CBA_fnc_globalEvent;
 ```
 By broadcasting a global, rather than remote event, CBA guarantees that the server handles it, even if we are running as the MP host.
