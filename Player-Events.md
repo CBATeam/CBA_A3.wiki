@@ -57,10 +57,10 @@ __Parameters:__ [`_playerUnit` \<OBJECT\>, `_newSelectedWeapon` \<STRING\>, `_ol
 ```
 ___
 * `"loadout"`: This event is executed when the players loadout changes. It is not executed when the ammunition counter is decreased after firing a weapon.  
-__Parameters:__ [`_playerUnit` \<OBJECT\>, `_oldUnitLoadout` \<ARRAY\>, `_newUnitLoadout` \<ARRAY\>]
+__Parameters:__ [`_playerUnit` \<OBJECT\>, `_newUnitLoadout` \<ARRAY\>, `_oldUnitLoadout` \<ARRAY\>]
 ```sqf
 ["loadout", {
-    params ["_unit", "_oldUnitLoadout", "_newLoadout"];
+    params ["_unit", "_newUnitLoadout", "_oldUnitLoadout"];
     systemChat str "Inventory changed.";
 }, true] call CBA_fnc_addPlayerEventHandler;
 ```
