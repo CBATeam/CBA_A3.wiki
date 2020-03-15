@@ -5,6 +5,7 @@ This page describes how you can setup your development environment for CBA, allo
 - Arma 3
 - Arma 3 Tools (available on Steam)
 - Run Arma 3 and Arma 3 Tools directly from Steam once to install registry entries (and again after every update)
+- [Windows] PowerShell v3.0+
 
 
 ## Getting Source Code
