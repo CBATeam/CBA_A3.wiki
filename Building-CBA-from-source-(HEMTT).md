@@ -24,7 +24,7 @@ If you just want to create a quick and dirty build, you can also directly downlo
 
 ### Initial Setup
 
-Execute `setup.bat` in `tools` folder (Windows) or download [this HEMTT binary](https://github.com/synixebrett/HEMTT/suites/521590591/artifacts/2919459) and place `hemtt.exe` in project root (Linux).
+Execute `setup.bat` in `tools` folder (Windows) or download [this HEMTT binary](https://github.com/synixebrett/HEMTT/suites/523328189/artifacts/2950627) and place `hemtt` in project root (Linux).
 
 #### File Patching Setup
 
