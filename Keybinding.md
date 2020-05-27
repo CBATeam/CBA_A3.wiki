@@ -46,7 +46,7 @@ Returns:
  Returns the current keybind for the action [Array]
 ```
 
-If upCode returns `true`, block all further actions bound to this key, including base game actions.
+If _downCode returns `true`, block all further actions bound to this key, including base game actions.
 
 ### Example
 
