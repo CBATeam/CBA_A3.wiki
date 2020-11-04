@@ -1,6 +1,6 @@
 # Introduction
 The Extended Event Handler system was originally created by Solus for Arma 1 and allows a virtually infinite amount of event handlers to be used together from different addons. The event handlers are executed for the matching class and all inheriting classes.  
-Normally event handlers can only be added in configs, and trying to add a new event handler caused all previous event handlers to be overwritten. This addon allows that limitation to be overcome. This is mostly useful for having addons that can add different functionality, for example visual effecs and medical systems.
+Normally event handlers can only be added in configs, and trying to add a new event handler caused all previous event handlers to be overwritten. This addon allows that limitation to be overcome. This is mostly useful for having addons that can add different functionality, for example visual effects and medical systems.
 
 ## Once per mission event handlers
 In addition to the normal set of game events that XEH can handle, you can create event handlers that run only once per game session. These are the *PreInit* and *PostInit* event handlers.
