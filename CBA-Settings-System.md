@@ -134,14 +134,18 @@ __SLIDER__:
 + 3: Number of displayed trailing decimals (should be 0, 1 or 2) \<NUMBER\>
 + 4: Percentage display \<BOOL\>
 
+Example: `[1, 25, 5, 2]` (value), `[0, 1, 0.5, 2, true]` (percentage)
+
 __LIST__:
 + 0: Values this setting can take. \<ARRAY\>
 + 1: Corresponding pretty names for the ingame _settings menu_. Can be stringtable entries. \<ARRAY\>
-+ 2: __Index__ of the default value. __Not__ the default value itself. \<NUMBER\>  
++ 2: __Index__ of the default value. __Not__ the default value itself. \<NUMBER\>
+
 Example: `[[false, true], ["STR_A3_OPTIONS_DISABLED", "STR_A3_OPTIONS_ENABLED"], 0]`
 
 __COLOR__:
-+ Default color. Array size can be 3 or 4, depending on whether the setting uses the alpha value. \<ARRAY\>  
++ Default color. Array size can be 3 or 4, depending on whether the setting uses the alpha value. \<ARRAY\>
+
 Example: `[1,0,0]` (red), `[1,1,0,0.5]` (semi transparent yellow)
 
 ### Global and local settings (`_isGlobal`)
