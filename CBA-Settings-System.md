@@ -132,6 +132,7 @@ __SLIDER__:
 + 1: Maximum (highest possible value) \<NUMBER\>
 + 2: Default value \<NUMBER\>
 + 3: Number of displayed trailing decimals (should be 0, 1 or 2) \<NUMBER\>
++ 4: Percentage display \<BOOL\>
 
 __LIST__:
 + 0: Values this setting can take. \<ARRAY\>
