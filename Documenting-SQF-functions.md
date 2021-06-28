@@ -20,7 +20,7 @@ Place a header (which can be a `/* */` or `//` style block) in the function sour
 ```
 Any other word followed by a colon can be used as a heading, though standardisation by using "Parameters", "Example:", "Examples:", "Limitations:","Returns:" is a good idea. Always put content on the line after the heading line. An empty line separates paragraphs.
 
-For full details, see the [NaturalDocs documentation](http://www.naturaldocs.org/documenting.html).
+For full details, see the [NaturalDocs documentation](https://www.naturaldocs.org/reference).
 
 ## Template
 
