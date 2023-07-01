@@ -61,7 +61,7 @@ Alternatively one can use _Addon Builder_ to create a PBO that contains the user
 
 ### Userconfig limitations
 - Settings defined in the userconfig cannot be changed in the ingame _settings menu_.
-- Setting values in the userconfig cannot be multiline (arrays must be defined in single line etc.)
+- (v3.15.8 or earlier) Setting values in the userconfig cannot be multiline (arrays must be defined in single line etc.)
 
 ## Export and Import Function
 Settings can be exported to the clipboard and imported from the clipboard using the ingame _settings menu_ in a format that can be stored in any type of text file.  
