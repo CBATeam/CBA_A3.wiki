@@ -1,4 +1,4 @@
-This page describes how you can setup your development environment for CBA, allowing you to properly build CBA and utilize file patching, using [**HEMTT**](https://github.com/synixebrett/HEMTT). For Mikero tools, see [Building CBA from source](https://github.com/CBATeam/CBA_A3/wiki/Building-CBA-from-source).
+This page describes how you can setup your development environment for CBA, allowing you to properly build CBA and utilize file patching, using [**HEMTT**](https://github.com/BrettMayson/HEMTT). For Mikero tools, see [Building CBA from source](https://github.com/CBATeam/CBA_A3/wiki/Building-CBA-from-source).
 
 ## Requirements
 
