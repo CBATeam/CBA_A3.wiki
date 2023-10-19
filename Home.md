@@ -43,8 +43,7 @@ Most of the community will only need to use CBA since it will become a requireme
 
 Download:
  * [GitHub](https://github.com/CBATeam/CBA_A3/releases/latest)
- * [Armaholic](http://www.armaholic.com/page.php?id=18768)
- * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
+ * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
  * [Steam Workshop Nightly Build](https://steamcommunity.com/sharedfiles/filedetails/?id=1920404324)
 
 Use:
@@ -57,7 +56,7 @@ Use:
 
 Almost everyone making content for the game would benefit from using CBA.
 
-* [Function library reference](http://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
+* [Function library reference](https://cbateam.github.io/CBA_A3/docs/files/overview-txt.html)
 * [Requesting new functionality](Requesting-new-functionality)
 * [Changelog](https://github.com/CBATeam/CBA_A3/releases)
 
