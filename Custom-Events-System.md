@@ -36,6 +36,15 @@ ___
 ```sqf
 ["tag_testEvent", "test message global (JIP)"] call CBA_fnc_globalEventJIP;
 ```
+
+___
+* [CBA_fnc_removeGlobalEventJIP](https://cbateam.github.io/CBA_A3/docs/files/events/fnc_removeGlobalEventJIP-sqf.html): Removes a globalEventJIP ID.  Optionally will wait until an object is deleted.
+```sqf
+private _jipId = ["tag_testEvent", "test message global (JIP)"] call CBA_fnc_globalEventJIP;
+
+[_jipId] call CBA_fnc_removeGlobalEventJIP;
+[_jipId, _object] call CBA_fnc_removeGlobalEventJIP; // remove from JIP stack once _object is deleted
+```
 ___
 * [CBA_fnc_remoteEvent](https://cbateam.github.io/CBA_A3/docs/files/events/fnc_remoteEvent-sqf.html): Raise an event which will be handled on every other machine except the local one. The event will _never_ be executed in singleplayer mode.
 ```sqf
