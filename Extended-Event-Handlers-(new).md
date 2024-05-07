@@ -306,3 +306,21 @@ class CfgVehicles {
     };
 };
 ```
+
+## Event handlers related to displays
+
+```
+class Extended_DisplayLoad_EventHandlers {
+    class RscUnitInfo {
+        TAG_test_hudInit = "_this call TAG_fnc_hudOnLoad";
+    };
+};
+```
+
+```
+class Extended_DisplayUnload_EventHandlers {
+    class RscUnitInfo {
+        TAG_test_hudTerminate = "_this call TAG_fnc_hudOnUnload";
+    };
+};
+```
