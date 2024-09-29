@@ -102,7 +102,7 @@ The possible values a setting can take depend on the type of the setting.
 ```
 Parameters:
     _setting     - Unique setting name. Matches resulting variable name <STRING>
-    _settingType - Type of setting. Can be "CHECKBOX", "EDITBOX", "LIST", "SLIDER" or "COLOR" <STRING>
+    _settingType - Type of setting. Can be "CHECKBOX", "EDITBOX", "LIST", "SLIDER", "COLOR" or "TIME" <STRING>
     _title       - Display name or display name + tooltip (optional, default: same as setting name) <STRING, ARRAY>
     _category    - Category for the settings menu + optional sub-category <STRING, ARRAY>
     _valueInfo   - Extra properties of the setting depending of _settingType. See examples below <ANY>
@@ -112,12 +112,13 @@ Parameters:
 ```
 
 ### Supported setting types (`_settingType`)
-Currently five different setting "types" are supported:
+Currently six different setting "types" are supported:
 - __CHECKBOX__: A checkbox. The resulting settings _value_ is a boolean.
 - __EDITBOX__: A string type setting that players can type.
 - __SLIDER__: Resulting settings _value_ is a number between a `min` and a `max` value. (e.g. view distance slider)
 - __LIST__: A dropdown list. Resulting _value_ can be anything, but only one item can be selected at any time.
-- __COLOR__: Will create a "color picker" setting. The _value_ will be an array representing a color.  
+- __COLOR__: Will create a "color picker" setting. The _value_ will be an array representing a color.
+- __TIME__: Similar to a slider, but allows input in the HH:MM:SS format and returns the corresponding value in seconds.
 The array size can be 3 or 4, depending on the passed default value. The fourth element will represent the opacity ("alpha value").
 
 ### Optional Sub-Category
@@ -147,6 +148,11 @@ Example: `[[false, true], ["STR_A3_OPTIONS_DISABLED", "STR_A3_OPTIONS_ENABLED"],
 __COLOR__:
 + Default color. Array size can be 3 or 4, depending on whether the setting uses the alpha value. \<ARRAY\>  
 Example: `[1,0,0]` (red), `[1,1,0,0.5]` (semi transparent yellow)
+
+__TIME__:
+* 0: Minimum (lowest possible value) \<NUMBER\>
+* 1: Maximum (highest possible value) \<NUMBER\>
+* 2: Default value \<NUMBER\>
 
 ### Global and local settings (`_isGlobal`)
 A setting can be changed on all machines by default. Sometimes you want a specific setting to be the same on all machines. By setting `_isGlobal` to `true` or `1`, the setting will always overwrite the clients and is therefore the same on all connected machines.  
